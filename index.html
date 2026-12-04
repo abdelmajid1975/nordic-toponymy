@@ -3,10 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nord-Arabic Toponymy v2.0</title>
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link href="https://googleapis.com" rel="stylesheet">
+    <title>Nordic Toponymy v2.0</title>
     <style>
         :root {
             --primary: #1e3a8a;
@@ -17,16 +14,15 @@
             --text-main: #0f172a;
             --text-muted: #64748b;
             --border-color: #e2e8f0;
-            --badge-ar: #dcfce7;
-            --badge-ar-text: #166534;
-            --badge-amz: #fef3c7;
-            --badge-amz-text: #92400e;
-            --badge-lat: #e0e7ff;
-            --badge-lat-text: #3730a3;
+            --badge-norse: #e0e7ff;
+            --badge-norse-text: #3730a3;
+            --badge-arabic: #dcfce7;
+            --badge-arabic-text: #166534;
+            --badge-sami: #fef3c7;
+            --badge-sami-text: #92400e;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-        body { font-family: 'Cairo', 'Inter', sans-serif; background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
-        body[dir="ltr"] { font-family: 'Inter', 'Cairo', sans-serif; }
+        body { font-family: system-ui, -apple-system, sans-serif; background-color: var(--bg-color); color: var(--text-main); line-height: 1.6; }
         header { background: linear-gradient(135deg, var(--primary) 0%, #172554 100%); color: white; padding: 1.5rem 5%; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
         .header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
         .logo-area h1 { font-size: 1.4rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
@@ -45,9 +41,9 @@
         .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.75rem; gap: 0.5rem; }
         .place-name { font-size: 1.25rem; font-weight: 700; color: var(--primary); }
         .origin-badge { font-size: 0.75rem; padding: 0.25rem 0.65rem; border-radius: 6px; font-weight: 700; white-space: nowrap; }
-        .origin-arabic { background: var(--badge-ar); color: var(--badge-ar-text); }
-        .origin-amazigh { background: var(--badge-amz); color: var(--badge-amz-text); }
-        .origin-latin { background: var(--badge-lat); color: var(--badge-lat-text); }
+        .origin-norse { background: var(--badge-norse); color: var(--badge-norse-text); }
+        .origin-arabic { background: var(--badge-arabic); color: var(--badge-arabic-text); }
+        .origin-sami { background: var(--badge-sami); color: var(--badge-sami-text); }
         .region-tag { font-size: 0.85rem; color: var(--secondary); font-weight: 600; margin-bottom: 0.75rem; display: block; }
         .etymology-text { font-size: 0.95rem; margin-bottom: 1.25rem; }
         .card-footer { border-top: 1px solid var(--border-color); padding-top: 0.75rem; display: flex; justify-content: flex-end; }
@@ -68,20 +64,20 @@
     <header>
         <div class="header-container">
             <div class="logo-area">
-                <h1><span id="app-title">الطبونيميا الشمالية والعربية</span> <span class="version-badge">v2.0</span></h1>
-                <p id="app-subtitle">قاعدة بيانات تفاعلية لدراسة أصول الأسماء الجغرافية في شمال المغرب وحوض المتوسط</p>
+                <h1><span id="app-title">الطبونيميا النوردية والعربية</span> <span class="version-badge">v2.0</span></h1>
+                <p id="app-subtitle">قاعدة بيانات تفاعلية لدراسة أصول الأسماء الجغرافية الاسكندنافية والتقاطعات العربية</p>
             </div>
             <button type="button" id="lang-toggle" class="lang-btn"><span>🌐</span> <span id="lang-btn-text">English</span></button>
         </div>
     </header>
     <main>
         <section class="controls-panel">
-            <input type="text" id="search-input" class="search-input" placeholder="ابحث باسم المكان، المنطقة، أو الجذر اللغوي...">
+            <input type="text" id="search-input" class="search-input" placeholder="ابحث باسم المكان، الدولة، أو الجذر...">
             <div class="filter-buttons" id="filter-container">
                 <button type="button" class="filter-btn active" data-filter="all" id="filter-all">الكل</button>
-                <button type="button" class="filter-btn" data-filter="arabic" id="filter-arabic">أصل عربي</button>
-                <button type="button" class="filter-btn" data-filter="amazigh" id="filter-amazigh">أصل أمازيغي</button>
-                <button type="button" class="filter-btn" data-filter="latin" id="filter-latin">أصل لاتيني / إيبيري</button>
+                <button type="button" class="filter-btn" data-filter="norse" id="filter-norse">نوردي قديم</button>
+                <button type="button" class="filter-btn" data-filter="arabic" id="filter-arabic">تأثير عربي</button>
+                <button type="button" class="filter-btn" data-filter="sami" id="filter-sami">أصل سامي</button>
             </div>
         </section>
         <div class="stats-bar"><span id="results-count">عرض 0 مواقع</span></div>
@@ -101,21 +97,21 @@
             </div>
         </div>
     </div>
-    <footer><p id="footer-text">Nord-Arabic Toponymy v2.0 — GitHub</p></footer>
+    <footer><p id="footer-text">Nordic Toponymy v2.0 — GitHub</p></footer>
     <script>
         const toponymsData = [
-            { id: 1, origin: "amazigh", name: { ar: "طنجة (Tingi)", en: "Tangier (Tingi)" }, region: { ar: "جهة طنجة تطوان الحسيمة", en: "Tanger-Tetouan-Al Hoceima" }, summary: { ar: "يرتبط الاسم بـ 'تينجيس' زوجة عنتي، أو الجذر الأمازيغي 'تنجي' بمعنى البحيرة.", en: "Linked to 'Tingis', wife of Antaeus, or the Amazigh root 'Tingi' meaning lagoon." }, details: { ar: "من أقدم المدن المأهولة في شمال إفريقيا، مرّ اسمها من الفينيقية إلى اللاتينية ثم العربية محتفظاً بجذره الأمازيغي.", en: "One of the oldest cities in North Africa; its name evolved from Phoenician to Latin and Arabic, keeping its Amazigh root." }, coords: "35.7595° N, 5.8340° W" },
-            { id: 2, origin: "amazigh", name: { ar: "تطوان (تيطاوين)", en: "Tetouan (Tittawin)" }, region: { ar: "جهة طنجة تطوان الحسيمة", en: "Tanger-Tetouan-Al Hoceima" }, summary: { ar: "كلمة أمازيغية بصيغة الجمع تعني 'العيون' أو 'ينابيع المياه' لكثرة عيونها.", en: "Amazigh plural noun meaning 'the eyes' or 'water springs', referring to its abundant springs." }, details: { ar: "تسمية طبوغرافية تصف وفرة الموارد المائية المتدفقة من جبل درسة.", en: "A topographic toponym describing the abundant water springs flowing from Mount Dersa." }, coords: "35.5889° N, 5.3626° W" },
-            { id: 3, origin: "arabic", name: { ar: "القصر الكبير", en: "Ksar El Kebir" }, region: { ar: "حوض اللوكوس - الشمال الغربي", en: "Loukkos Basin - Northwest" }, summary: { ar: "تسمية عربية تعود للعصر الموحدي، حيث شُيّد كحصن عسكري كبير على وادي اللوكوس.", en: "Arabic toponym from the Almohad era, built as a major fortress on the Loukkos River." }, details: { ar: "عُرفت قديماً باسم 'سوق كتامة' قبل أن يغلب عليها اسم 'القصر الكبير' تمييزاً لها عن القصر الصغير.", en: "Formerly known as 'Souk Ketama' before 'Al-Qasr Al-Kabir' prevailed to distinguish it from Ksar Es-Seghir." }, coords: "35.0004° N, 5.9038° W" },
-            { id: 4, origin: "latin", name: { ar: "سبتة (Septem Fratres)", en: "Ceuta (Septem Fratres)" }, region: { ar: "مضيق جبل طارق", en: "Strait of Gibraltar" }, summary: { ar: "مشتقة من التسمية اللاتينية 'الإخوة السبعة' في إشارة إلى التلال السبعة المحيطة بها.", en: "Derived from the Latin 'Seven Brothers', referring to the seven surrounding hills." }, details: { ar: "اختُصر الاسم اللاتيني إلى 'Septem'، ومنه انتقل إلى العربية بصيغة 'سبتة' وإلى الإسبانية 'Ceuta'.", en: "Shortened in the Middle Ages to 'Septem', adapting into Arabic as 'Sabta' and Spanish as 'Ceuta'." }, coords: "35.8894° N, 5.3213° W" },
-            { id: 5, origin: "arabic", name: { ar: "الرباط (رباط الفتح)", en: "Rabat (Ribat Al-Fath)" }, region: { ar: "الساحل الأطلسي الشمالي", en: "Northern Atlantic Coast" }, summary: { ar: "تسمية عربية مشتقة من 'الرباط' أي الحصن العسكري، وأضاف إليه الموحدون صفة 'الفتح'.", en: "Arabic name from 'Ribat' (military outpost), to which the Almohads added 'Al-Fath' (Victory)." }, details: { ar: "تأسس كنواة عسكرية على مصب أبي رقراق ثم توسع في العصر الموحدي ليصبح عاصمة كبرى.", en: "Founded as a military outpost at the Bou Regreg river mouth and expanded into a grand capital." }, coords: "34.0209° N, 6.8416° W" },
-            { id: 6, origin: "amazigh", name: { ar: "شفشاون (أشاون)", en: "Chefchaouen (Ashawen)" }, region: { ar: "جبال الريف الغربي", en: "Western Rif Mountains" }, summary: { ar: "اسم مركب من 'شوف' (انظر) و'أشاون' (القرون) في إشارة إلى قمتي الجبل.", en: "Compound name from 'Shuf' (look) and 'Ashawen' (horns), referring to the twin mountain peaks." }, details: { ar: "أسسها مولاي علي بن راشد سنة 1471م، وتمثل تلاقحاً لغوياً بين الدارجة والأمازيغية.", en: "Founded in 1471 by Moulay Ali ibn Rashid, representing a vivid Arabic-Amazigh linguistic fusion." }, coords: "35.1688° N, 5.2636° W" },
-            { id: 7, origin: "latin", name: { ar: "أصيلة (Zilis)", en: "Asilah (Zilis)" }, region: { ar: "الساحل الأطلسي الشمالي", en: "Northern Atlantic Coast" }, summary: { ar: "يعود الاسم إلى المدينة الفينيقية والرومانية 'زيليس' ثم حُوّر إلى 'أزيلا' ثم 'أصيلة'.", en: "Traces back to the ancient Phoenician-Roman city 'Zilis', later adapted to 'Azila' and 'Asilah'." }, details: { ar: "خضع الاسم لقواعد الإبدال الصوتي في العربية حيث أُبدلت الزاي صاداً مع إضافة همزة الوصل.", en: "Underwent Arabic phonetic shifts, changing 'Z' to 'S' (Sad) with an initial prosthetic Alif." }, coords: "35.4652° N, 6.0348° W" },
-            { id: 8, origin: "arabic", name: { ar: "العرائش", en: "Larache (Al-Araish)" }, region: { ar: "مصب وادي اللوكوس", en: "Mouth of the Loukkos River" }, summary: { ar: "جمع 'عريش' في العربية، ويعني الكروم المرفوعة على الأعمدة لكثرة بساتينها.", en: "Plural of 'Arish' in Arabic, meaning trellised grapevines, named for its lush orchards." }, details: { ar: "نشأت قرب أطلال 'ليكسوس' القديمة، ومن الصيغة العربية اشتُق النطق الحديث 'Larache'.", en: "Grew near ancient 'Lixus'; from the Arabic 'Al-Araish', the modern spelling 'Larache' was derived." }, coords: "35.1932° N, 6.1557° W" }
+            { id: 1, origin: "norse", name: { ar: "ريكيافيك (Reykjavík)", en: "Reykjavík" }, region: { ar: "آيسلندا", en: "Iceland" }, summary: { ar: "تسمية نوردية قديمة تعني 'خليج الدخان'، في إشارة إلى الأبخرة المتصاعدة من الينابيع الساخنة.", en: "Old Norse for 'Bay of Smoke', referring to the steam rising from local hot springs." }, details: { ar: "أطلقها المستوطن النوردي إنغولفور أرنارسون سنة 874م؛ تتكون من 'Reykja' (دخان) و'vík' (خليج صغير).", en: "Named by Norse settler Ingólfur Arnarson in 874 AD; combines 'Reykja' (smoke) and 'vík' (bay/cove)." }, coords: "64.1466° N, 21.9426° W" },
+            { id: 2, origin: "norse", name: { ar: "أوسلو (Oslo)", en: "Oslo" }, region: { ar: "النرويج", en: "Norway" }, summary: { ar: "مشتقة من النوردية القديمة 'Ásló'، وتعني 'مرج الآلهة' أو 'السهل الواقع أسفل التل'.", en: "Derived from Old Norse 'Ásló', meaning 'Meadow of the Gods' or 'Plain beneath the ridge'." }, details: { ar: "تُعد من أقدم العواصم الاسكندنافية، حيث يرتبط الجذر 'Ás' في الميثولوجيا النوردية بالآلهة أو بالتلال المرتفعة.", en: "One of Scandinavia's oldest capitals; the root 'Ás' refers either to the Æsir gods or a mountain ridge." }, coords: "59.9139° N, 10.7522° E" },
+            { id: 3, origin: "norse", name: { ar: "ستوكهولم (Stockholm)", en: "Stockholm" }, region: { ar: "السويد", en: "Sweden" }, summary: { ar: "اسم مركب في النوردية والسويدية القديمة من 'Stokkr' (جذع شجرة) و'Holmr' (جزيرة صغيرة).", en: "Compound from Old Norse 'Stokkr' (log) and 'Holmr' (islet), meaning 'Log Island'." }, details: { ar: "يعود الاسم إلى الحواجز الخشبية التي كانت تُنصب لحماية المضيق المائي في العصور الوسطى.", en: "Refers to the wooden log barriers placed in the strait for defense during the Middle Ages." }, coords: "59.3293° N, 18.0686° E" },
+            { id: 4, origin: "arabic", name: { ar: "سيركلاند (Serkland)", en: "Serkland" }, region: { ar: "السجلات النوردية (الشرق)", en: "Old Norse Sagas (The East)" }, summary: { ar: "الاسم النوردي القديم لبلاد الخلافة العباسية والعالم الإسلامي، ويعني 'أرض الحرير' أو 'أرض السراسنة'.", en: "Old Norse toponym for the Abbasid Caliphate and Islamic lands, meaning 'Land of Silk' or 'Land of Saracens'." }, details: { ar: "وردت التسمية بكثرة في الأحجار الرونية السويدية التي تخلد رحلات الفايكنج عبر نهر الفولغا نحو بغداد وبحر قزوين.", en: "Frequently inscribed on Swedish runestones commemorating Viking voyages via the Volga to Baghdad and the Caspian Sea." }, coords: "33.3152° N, 44.3661° E" },
+            { id: 5, origin: "arabic", name: { ar: "بلاد المجوس (Al-Majus)", en: "Bilad al-Majus" }, region: { ar: "المصادر الجغرافية العربية", en: "Medieval Arabic Geographies" }, summary: { ar: "التسمية التي أطلقها الجغرافيون العرب (مثل الإدريسي وابن فضلان) على بلاد النورمان والفايكنج في الشمال.", en: "The Arabic geographic designation used by Al-Idrisi and Ibn Fadlan for Viking and Norse territories." }, details: { ar: "وثّق الشريف الإدريسي في 'نزهة المشتاق' أسماء المدن والجزر الاسكندنافية مستخدماً الصيغ الصوتية العربية.", en: "Al-Idrisi documented Scandinavian towns and islands in 'Tabula Rogeriana' using Arabic phonetic adaptations." }, coords: "60.4720° N, 8.4689° E" },
+            { id: 6, origin: "sami", name: { ar: "لاب لاند (Sápmi)", en: "Sápmi (Lapland)" }, region: { ar: "أقصى شمال اسكندنافيا", en: "Northern Fennoscandia" }, summary: { ar: "التسمية الأصلية بلغة السامي (Sápmi) لموطن السكان الأصليين في شمال النرويج والسويد وفنلندا.", en: "The indigenous Sámi toponym for their traditional homeland spanning northern Norway, Sweden, and Finland." }, details: { ar: "تتميز طبونيميا السامي بدقتها الطبوغرافية في وصف التضاريس الثلجية ومسارات هجرة الرنة.", en: "Sámi toponymy is renowned for its precise topographic descriptions of Arctic terrain and reindeer routes." }, coords: "67.9222° N, 26.5046° E" },
+            { id: 7, origin: "norse", name: { ar: "تروندهايم (Trondheim)", en: "Trondheim (Niðaróss)" }, region: { ar: "وسط النرويج", en: "Central Norway" }, summary: { ar: "تعني 'موطن الأقوياء'، وعُرفت قديماً باسم 'نيداروس' أي 'مصب نهر نيد'.", en: "Means 'Home of the Strong', formerly known as 'Niðaróss' (Mouth of the River Nid)." }, details: { ar: "كانت العاصمة الأولى للنرويج في عصر الفايكنج، واللاحقة '-heim' تعني الموطن أو الدار في اللغات الجرمانية الشمالية.", en: "Norway's first capital during the Viking Age; the suffix '-heim' denotes home or settlement in North Germanic." }, coords: "63.4305° N, 10.3951° E" },
+            { id: 8, origin: "norse", name: { ar: "كوبنهاغن (København)", en: "Copenhagen (København)" }, region: { ar: "الدنمارك", en: "Denmark" }, summary: { ar: "مشتقة من النوردية والدنماركية القديمة 'Køpmannæhafn'، وتعني 'ميناء التجار'.", en: "Derived from Old Danish 'Køpmannæhafn', meaning 'Merchants' Harbor'." }, details: { ar: "تعكس التسمية الدور التجاري المحوري للمدينة على مضيق أوريسند الرابط بين بحر الشمال وبحر البلطيق.", en: "Reflects the city's pivotal commercial role on the Øresund strait connecting the North and Baltic Seas." }, coords: "55.6761° N, 12.5683° E" }
         ];
         const uiTranslations = {
-            ar: { title: "الطبونيميا الشمالية والعربية", subtitle: "قاعدة بيانات تفاعلية لدراسة أصول الأسماء الجغرافية في شمال المغرب وحوض المتوسط", langBtn: "English", searchPlaceholder: "ابحث باسم المكان، المنطقة، أو الجذر اللغوي...", filterAll: "الكل", filterArabic: "أصل عربي", filterAmazigh: "أصل أمازيغي", filterLatin: "أصل لاتيني / إيبيري", detailsBtn: "التفاصيل اللغوية ←", emptyState: "لم يتم العثور على نتائج مطابقة.", footer: "Nord-Arabic Toponymy v2.0 — GitHub", origins: { arabic: "أصل عربي", amazigh: "أصل أمازيغي", latin: "أصل لاتيني" }, countText: (n) => `عرض ${n} من المواقع الجغرافية` },
-            en: { title: "Nord-Arabic Toponymy", subtitle: "Interactive database exploring geographical place names across Northern Morocco & the Mediterranean", langBtn: "العربية", searchPlaceholder: "Search by place name, region, or root...", filterAll: "All", filterArabic: "Arabic Origin", filterAmazigh: "Amazigh Origin", filterLatin: "Latin / Iberian Origin", detailsBtn: "Linguistic Details →", emptyState: "No matching toponyms found.", footer: "Nord-Arabic Toponymy v2.0 — GitHub", origins: { arabic: "Arabic Origin", amazigh: "Amazigh Origin", latin: "Latin Origin" }, countText: (n) => `Showing ${n} geographical locations` }
+            ar: { title: "الطبونيميا النوردية والعربية", subtitle: "قاعدة بيانات تفاعلية لدراسة أصول الأسماء الجغرافية الاسكندنافية والتقاطعات العربية", langBtn: "English", searchPlaceholder: "ابحث باسم المكان، الدولة، أو الجذر...", filterAll: "الكل", filterNorse: "نوردي قديم", filterArabic: "تأثير عربي", filterSami: "أصل سامي", detailsBtn: "التفاصيل اللغوية ←", emptyState: "لم يتم العثور على نتائج مطابقة.", footer: "Nordic Toponymy v2.0 — GitHub", origins: { norse: "نوردي قديم", arabic: "تأثير عربي", sami: "أصل سامي" }, countText: (n) => `عرض ${n} من المواقع الجغرافية` },
+            en: { title: "Nordic & Arabic Toponymy", subtitle: "Interactive database exploring Scandinavian place names & Arabic historical intersections", langBtn: "العربية", searchPlaceholder: "Search by place name, country, or root...", filterAll: "All", filterNorse: "Old Norse", filterArabic: "Arabic Influence", filterSami: "Sámi Origin", detailsBtn: "Linguistic Details →", emptyState: "No matching toponyms found.", footer: "Nordic Toponymy v2.0 — GitHub", origins: { norse: "Old Norse", arabic: "Arabic Influence", sami: "Sámi Origin" }, countText: (n) => `Showing ${n} geographical locations` }
         };
         let currentLang = 'ar', currentFilter = 'all', searchQuery = '';
         const langToggleBtn = document.getElementById('lang-toggle');
@@ -136,9 +132,9 @@
             document.getElementById('lang-btn-text').textContent = t.langBtn;
             searchInput.placeholder = t.searchPlaceholder;
             document.getElementById('filter-all').textContent = t.filterAll;
+            document.getElementById('filter-norse').textContent = t.filterNorse;
             document.getElementById('filter-arabic').textContent = t.filterArabic;
-            document.getElementById('filter-amazigh').textContent = t.filterAmazigh;
-            document.getElementById('filter-latin').textContent = t.filterLatin;
+            document.getElementById('filter-sami').textContent = t.filterSami;
             document.getElementById('footer-text').textContent = t.footer;
             renderCards();
         }
