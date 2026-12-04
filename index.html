@@ -154,10 +154,26 @@
             document.getElementById('tab-roots').textContent = `${t.tabs.roots} (${(db.arabic_roots || []).length})`;
             document.getElementById('tab-laws').textContent = `${t.tabs.laws} (${(db.laws || []).length})`;
             render();
+        
+        function findPhoneticMatches(meaningEn, meaningAr, nordicWord) {
+            const stop = ['suffix', 'the', 'of', 'and', 'or', 'in', 'a', 'an', 'small', 'large', 'old', 'city', 'historical', 'town'];
+            const enW = (meaningEn || '').toLowerCase().replace(/[^a-z\s]/g, '').split(/\s+/).filter(w => w.length > 2 && !stop.includes(w));
+            const arW = (meaningAr || '').replace(/[^\u0600-\u06FF\s]/g, '').split(/\s+/).filter(w => w.length > 2);
+            return (db.arabic_roots || []).filter(r => {
+                const rEn = (r.meaning_en || '').toLowerCase(), rAr = (r.meaning_ar || '');
+                return enW.some(w => rEn.includes(w)) || arW.some(w => rAr.includes(w));
+            }).map(m => {
+                const laws = [], root = m.root || '', nw = (nordicWord || '').toLowerCase();
+                if (/[حعغخ]/.test(root)) laws.push(db.laws[0]);
+                if (/ب/.test(root) && /[pvwf]/.test(nw)) laws.push(db.laws[1]);
+                if (/[صضطظ]/.test(root)) laws.push(db.laws[2]);
+                if (!laws.length && db.laws && db.laws[3]) laws.push(db.laws[3]);
+                return { rootObj: m, laws: laws.filter(Boolean) };
+            });
         }
+
         function render() {
-            const t = ui[currentLang];
-            const q = searchQuery.toLowerCase().trim();
+            const t = ui[currentLang], q = searchQuery.toLowerCase().trim();
             document.getElementById('tab-directory').textContent = `${t.tabs.directory} (${(db.toponym_directory || []).length})`;
             document.getElementById('tab-suffixes').textContent = `${t.tabs.suffixes} (${Object.keys(db.nordic_suffixes || {}).length})`;
             document.getElementById('tab-roots').textContent = `${t.tabs.roots} (${(db.arabic_roots || []).length})`;
@@ -165,77 +181,36 @@
 
             let items = [];
             if (currentTab === 'directory') {
-                items = (db.toponym_directory || []).filter(x =>
-                    `${x.name} ${x.region} ${x.type_ar} ${x.type_en}`.toLowerCase().includes(q)
-                );
+                items = (db.toponym_directory || []).filter(x => `${x.name} ${x.region} ${x.type_ar} ${x.type_en}`.toLowerCase().includes(q));
                 countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map((x, i) => `
-                    <article class="card">
-                        <div>
-                            <div class="card-header">
-                                <h3 class="place-name">${x.name}</h3>
-                                <span class="origin-badge">${x.region}</span>
-                            </div>
-                            <p class="etymology-text">${currentLang === 'ar' ? x.type_ar : x.type_en}</p>
-                        </div>
-                        <div class="card-footer">
-                            <button type="button" class="details-btn" data-type="directory" data-idx="${i}">${t.detailsBtn}</button>
-                        </div>
-                    </article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
+                gridEl.innerHTML = items.length ? items.map((x, i) => {
+                    const m = findPhoneticMatches(x.type_en, x.type_ar, x.name);
+                    const badge = m.length ? `<div class="rule-pill" style="margin-top:0.5rem;font-family:inherit;">🔗 ${currentLang === 'ar' ? 'المرادف العربي:' : 'Arabic Cognate:'} <strong>${m[0].rootObj.root}</strong> (${m[0].rootObj.translit})</div>` : '';
+                    return `<article class="card"><div><div class="card-header"><h3 class="place-name">${x.name}</h3><span class="origin-badge">${x.region}</span></div><p class="etymology-text">${currentLang === 'ar' ? x.type_ar : x.type_en}</p>${badge}</div><div class="card-footer"><button type="button" class="details-btn" data-type="directory" data-idx="${i}">${t.detailsBtn}</button></div></article>`;
+                }).join('') : `<div class="empty-state">${t.empty}</div>`;
             } else if (currentTab === 'suffixes') {
-                const entries = Object.entries(db.nordic_suffixes || {}).filter(([k, v]) =>
-                    `${k} ${v.meaning_ar} ${v.meaning_en} ${v.region_ar} ${v.region_en}`.toLowerCase().includes(q)
-                );
+                const entries = Object.entries(db.nordic_suffixes || {}).filter(([k, v]) => `${k} ${v.meaning_ar} ${v.meaning_en} ${v.region_ar} ${v.region_en}`.toLowerCase().includes(q));
                 countEl.textContent = t.count(entries.length);
-                gridEl.innerHTML = entries.length ? entries.map(([k, v]) => `
-                    <article class="card">
-                        <div>
-                            <div class="card-header">
-                                <h3 class="place-name">-${k}</h3>
-                                <span class="origin-badge">${currentLang === 'ar' ? v.region_ar : v.region_en}</span>
-                            </div>
-                            <p class="etymology-text">${currentLang === 'ar' ? v.meaning_ar : v.meaning_en}</p>
-                        </div>
-                        <div class="card-footer">
-                            <button type="button" class="details-btn" data-type="suffixes" data-key="${k}">${t.detailsBtn}</button>
-                        </div>
-                    </article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
+                gridEl.innerHTML = entries.length ? entries.map(([k, v]) => {
+                    const m = findPhoneticMatches(v.meaning_en, v.meaning_ar, k);
+                    const badge = m.length ? `<div class="rule-pill" style="margin-top:0.5rem;font-family:inherit;">🔗 ${currentLang === 'ar' ? 'الجذر العربي:' : 'Arabic Root:'} <strong>${m[0].rootObj.root}</strong> (${m[0].rootObj.translit})</div>` : '';
+                    return `<article class="card"><div><div class="card-header"><h3 class="place-name">-${k}</h3><span class="origin-badge">${currentLang === 'ar' ? v.region_ar : v.region_en}</span></div><p class="etymology-text">${currentLang === 'ar' ? v.meaning_ar : v.meaning_en}</p>${badge}</div><div class="card-footer"><button type="button" class="details-btn" data-type="suffixes" data-key="${k}">${t.detailsBtn}</button></div></article>`;
+                }).join('') : `<div class="empty-state">${t.empty}</div>`;
             } else if (currentTab === 'roots') {
-                items = (db.arabic_roots || []).filter(x =>
-                    `${x.root} ${x.translit} ${x.meaning_ar} ${x.meaning_en}`.toLowerCase().includes(q)
-                );
+                items = (db.arabic_roots || []).filter(x => `${x.root} ${x.translit} ${x.meaning_ar} ${x.meaning_en}`.toLowerCase().includes(q));
                 countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map((x, i) => `
-                    <article class="card">
-                        <div>
-                            <div class="card-header">
-                                <h3 class="place-name">${x.root}</h3>
-                                <span class="origin-badge">${x.translit}</span>
-                            </div>
-                            <p class="etymology-text">${currentLang === 'ar' ? x.meaning_ar : x.meaning_en}</p>
-                        </div>
-                        <div class="card-footer">
-                            <button type="button" class="details-btn" data-type="roots" data-idx="${i}">${t.detailsBtn}</button>
-                        </div>
-                    </article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
+                gridEl.innerHTML = items.length ? items.map((x, i) => `<article class="card"><div><div class="card-header"><h3 class="place-name">${x.root}</h3><span class="origin-badge">${x.translit}</span></div><p class="etymology-text">${currentLang === 'ar' ? x.meaning_ar : x.meaning_en}</p></div><div class="card-footer"><button type="button" class="details-btn" data-type="roots" data-idx="${i}">${t.detailsBtn}</button></div></article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
             } else if (currentTab === 'laws') {
-                items = (db.laws || []).filter(x =>
-                    `${x.name_ar} ${x.name_en} ${x.rule} ${x.desc_ar} ${x.desc_en}`.toLowerCase().includes(q)
-                );
+                items = (db.laws || []).filter(x => `${x.name_ar} ${x.name_en} ${x.rule} ${x.desc_ar} ${x.desc_en}`.toLowerCase().includes(q));
                 countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map((x, i) => `
-                    <article class="card">
-                        <div>
-                            <div class="card-header">
-                                <h3 class="place-name">${currentLang === 'ar' ? x.name_ar : x.name_en}</h3>
-                                <span class="origin-badge">#${x.id}</span>
-                            </div>
-                            <div class="rule-pill">${x.rule}</div>
-                            <p class="etymology-text">${currentLang === 'ar' ? x.desc_ar : x.desc_en}</p>
-                        </div>
-                    </article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
+                gridEl.innerHTML = items.length ? items.map(x => `<article class="card"><div><div class="card-header"><h3 class="place-name">${currentLang === 'ar' ? x.name_ar : x.name_en}</h3><span class="origin-badge">#${x.id}</span></div><div class="rule-pill">${x.rule}</div><p class="etymology-text">${currentLang === 'ar' ? x.desc_ar : x.desc_en}</p></div></article>`).join('') : `<div class="empty-state">${t.empty}</div>`;
             }
             window._currentList = items;
+        }
+
+        function buildComparisonHtml(matches) {
+            if (!matches.length) return `<p style="color:var(--text-muted);">${currentLang === 'ar' ? 'لا يوجد مرادف مباشر مسجل في الجذور.' : 'No direct cognate matched in roots.'}</p>`;
+            return matches.map(m => `<div style="background:var(--rule-bg);padding:1rem;border-radius:10px;margin-top:0.75rem;border:1px solid var(--border-color);"><div style="font-weight:700;color:var(--primary);font-size:1.1rem;">🔗 ${m.rootObj.root} (${m.rootObj.translit})</div><p style="margin:0.3rem 0;">${currentLang === 'ar' ? m.rootObj.meaning_ar : m.rootObj.meaning_en}</p>${m.laws.map(l => `<div style="margin-top:0.5rem;padding-top:0.5rem;border-top:1px dashed var(--border-color);font-size:0.9rem;"><span style="color:var(--secondary);font-weight:700;">⚖️ ${currentLang === 'ar' ? l.name_ar : l.name_en}</span><div style="font-family:monospace;color:var(--primary);margin:0.2rem 0;">${l.rule}</div><div style="color:var(--text-muted);">${currentLang === 'ar' ? l.desc_ar : l.desc_en}</div></div>`).join('')}</div>`).join('');
         }
 
         gridEl.addEventListener('click', (e) => {
@@ -247,28 +222,24 @@
                 document.getElementById('modal-title').textContent = x.name;
                 document.getElementById('modal-badge').textContent = x.region;
                 document.getElementById('modal-region').textContent = '';
-                document.getElementById('modal-body').innerHTML = `<p><strong>العربية:</strong> ${x.type_ar}</p><p><strong>English:</strong> ${x.type_en}</p>`;
+                document.getElementById('modal-body').innerHTML = `<p><strong>${currentLang === 'ar' ? 'الدلالة:' : 'Meaning:'}</strong> ${currentLang === 'ar' ? x.type_ar : x.type_en}</p><h4 style="margin-top:1rem;color:var(--primary);">${currentLang === 'ar' ? 'التحليل الصوتي والدلالي المقارن:' : 'Comparative Phonetic & Semantic Analysis:'}</h4>${buildComparisonHtml(findPhoneticMatches(x.type_en, x.type_ar, x.name))}`;
             } else if (type === 'suffixes') {
-                const k = btn.dataset.key;
-                const v = db.nordic_suffixes[k];
+                const k = btn.dataset.key, v = db.nordic_suffixes[k];
                 document.getElementById('modal-title').textContent = `-${k}`;
                 document.getElementById('modal-badge').textContent = v.region_ar;
                 document.getElementById('modal-region').textContent = v.region_en;
-                document.getElementById('modal-body').innerHTML = `<p><strong>المعنى:</strong> ${v.meaning_ar}</p><p><strong>Meaning:</strong> ${v.meaning_en}</p>`;
+                document.getElementById('modal-body').innerHTML = `<p><strong>${currentLang === 'ar' ? 'الدلالة:' : 'Meaning:'}</strong> ${currentLang === 'ar' ? v.meaning_ar : v.meaning_en}</p><h4 style="margin-top:1rem;color:var(--primary);">${currentLang === 'ar' ? 'التحليل الصوتي والدلالي المقارن:' : 'Comparative Phonetic & Semantic Analysis:'}</h4>${buildComparisonHtml(findPhoneticMatches(v.meaning_en, v.meaning_ar, k))}`;
             } else if (type === 'roots') {
                 const x = window._currentList[btn.dataset.idx];
                 document.getElementById('modal-title').textContent = `${x.root} (${x.translit})`;
-                document.getElementById('modal-badge').textContent = 'جذر عربي / Arabic Root';
+                document.getElementById('modal-badge').textContent = currentLang === 'ar' ? 'جذر عربي' : 'Arabic Root';
                 document.getElementById('modal-region').textContent = '';
-                document.getElementById('modal-body').innerHTML = `<p><strong>المعنى بالعربية:</strong> ${x.meaning_ar}</p><p><strong>English Meaning:</strong> ${x.meaning_en}</p>`;
+                document.getElementById('modal-body').innerHTML = `<p><strong>العربية:</strong> ${x.meaning_ar}</p><p><strong>English:</strong> ${x.meaning_en}</p>`;
             }
             modalOverlay.classList.add('open');
         });
 
-        document.getElementById('lang-toggle').addEventListener('click', () => {
-            currentLang = currentLang === 'ar' ? 'en' : 'ar';
-            updateLanguage();
-        });
+        document.getElementById('lang-toggle').addEventListener('click', () => { currentLang = currentLang === 'ar' ? 'en' : 'ar'; updateLanguage(); });
         searchInput.addEventListener('input', (e) => { searchQuery = e.target.value; render(); });
         document.getElementById('filter-container').addEventListener('click', (e) => {
             const btn = e.target.closest('.filter-btn');
@@ -280,7 +251,6 @@
         });
         document.getElementById('close-modal-btn').addEventListener('click', () => modalOverlay.classList.remove('open'));
         modalOverlay.addEventListener('click', (e) => { if (e.target === modalOverlay) modalOverlay.classList.remove('open'); });
-
         loadDatabase();
     </script>
 </body>
