@@ -241,7 +241,7 @@
     { "name": "Sápmi", "region": "Sámi Land", "type_ar": "موطن شعب السامي", "type_en": "Sámi homeland" },
     { "name": "Duottar", "region": "Sámi Land", "type_ar": "جبل التندرا", "type_en": "Tundra mountain" },
     { "name": "Njárga", "region": "Sámi Land", "type_ar": "رأس أرضي", "type_en": "Cape / Promontory" },
-      ,"geo_proofs": {
+  ] ,"geo_proofs": {
     "järvi": {
       "proof_ar": "البرهنة الجغرافية: بحيرات فنلندا الجليدية تتميز بحواف صخرية وترابية منحدرة تحيط بحوض الماء، وهو ما يطابق تماماً دلالة الجذر العربي (جُرْف) أي حافة الماء المنحدرة والمأكولة بالسيل.",
       "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a steep water-eroded bank."
