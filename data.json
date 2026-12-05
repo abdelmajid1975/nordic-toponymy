@@ -188,6 +188,53 @@
     { "name": "Geysir", "region": "Iceland", "type_ar": "نبع ماء فوار", "type_en": "Hot spring geyser" },
     { "name": "Sápmi", "region": "Sámi Land", "type_ar": "موطن شعب السامي", "type_en": "Sámi homeland" },
     { "name": "Duottar", "region": "Sámi Land", "type_ar": "جبل التندرا", "type_en": "Tundra mountain" },
-    { "name": "Njárga", "region": "Sámi Land", "type_ar": "رأس أرضي", "type_en": "Cape / Promontory" }
+    { "name": "Njárga", "region": "Sámi Land", "type_ar": "رأس أرضي", "type_en": "Cape / Promontory" },
+      ,"geo_proofs": {
+    "järvi": {
+      "proof_ar": "البرهنة الجغرافية: بحيرات فنلندا الجليدية تتميز بحواف صخرية وترابية منحدرة تحيط بحوض الماء، وهو ما يطابق تماماً دلالة الجذر العربي (جُرْف) أي حافة الماء المنحدرة والمأكولة بالسيل.",
+      "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a steep water-eroded bank."
+    },
+    "saari": {
+      "proof_ar": "البرهنة الجغرافية: يتكون الأرخبيل الفنلندي من عشرات الآلاف من الكتل اليابسة المعزولة وسط الماء، وهو عين مفهوم (الجزيرة) في الجغرافيا العربية التي سميت بذلك لانقطاعها وانعزالها عن البر.",
+      "proof_en": "Geographical Proof: The Finnish archipelago consists of thousands of landmasses isolated by water, matching the Arabic (Jazira) named for being cut off from the mainland."
+    },
+    "fjord": {
+      "proof_ar": "البرهنة الجغرافية: الفييورد النرويجي هو شق صخري عميق وضيق نحتته الأنهار الجليدية وتغمره مياه البحر، وهو الوصف الدقيق للجذر العربي (فُرْجَة) أي الشق المتسع بين جبلين.",
+      "proof_en": "Geographical Proof: A Norwegian fjord is a deep, narrow cleft carved by glaciers and flooded by the sea, matching the Arabic (Furja) meaning a cleft or gap between two mountains."
+    },
+    "by": {
+      "proof_ar": "البرهنة الجغرافية: نشأت المستوطنات والقرى الإسكندنافية الأولى (اللاحقة -by) حول مصادر المياه الجوفية العذبة، وهو ما يطابق الجذر العربي (بِئْر / بِير) حيث تُسمى المدن والقرى باسم البئر الذي قامت عليه (مثل بئر السبع).",
+      "proof_en": "Geographical Proof: Early Scandinavian villages (-by) clustered around freshwater sources, mirroring the Arabic (Bir/Well) where settlements are named after their vital water well."
+    },
+    "camp": {
+      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان المحصن أو التجمع السكني المؤقت الذي يتحول لقرية، وهو عين دلالة الجذر العربي (كَفْر) الذي يُطلق تاريخياً على القرية أو الموضع المحصن.",
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified encampment evolving into a village, matching the Arabic (Kafr) historically used for a village or fortified settlement."
+    },
+    "kamp": {
+      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان المحصن أو التجمع السكني، وهو عين دلالة الجذر العربي (كَفْر) الذي يُطلق تاريخياً على القرية أو الموضع المحصن.",
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified settlement, matching the Arabic (Kafr) historically used for a village."
+    },
+    "vaara": {
+      "proof_ar": "البرهنة الجغرافية: يُطلق مصطلح (Vaara) في شرق وشمال فنلندا على التلال المرتفعة المغطاة بالغابات الكثيفة وصعبة الاجتياز، وهو ما يطابق الجذر العربي (وَعْر) أي المكان المرتفع صعب المسالك.",
+      "proof_en": "Geographical Proof: (Vaara) refers to forested, rugged hills in northern/eastern Finland, matching the Arabic (Wa'r) denoting rugged, difficult-to-traverse terrain."
+    },
+    "tunturi": {
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Tunturi) الجبال القطبية الشاهقة والجرداء في إقليم لابلاند، وهو ما يوافق الجذر العربي (طَوْد) الذي يصف الجبل العظيم المرتفع في السماء.",
+      "proof_en": "Geographical Proof: (Tunturi) describes towering, treeless arctic mountains in Lapland, corresponding to the Arabic (Tawd) denoting a massive, towering mountain."
+    },
+    "niemi": {
+      "proof_ar": "البرهنة الجغرافية: يُطلق مصطلح (Niemi) على اللسان اليابس الممتد داخل البحيرة أو البحر كأنه ينمو ويتقدم في الماء، وهو ما يطابق الجذر العربي (نَمَا) الدال على الامتداد والنتوء.",
+      "proof_en": "Geographical Proof: (Niemi) describes a headland protruding into a lake or sea as if growing outward, matching the Arabic root (Nama) signifying extension and protrusion."
+    },
+    "kallio": {
+      "proof_ar": "البرهنة الجغرافية: تشير كلمة (Kallio) إلى الهضاب الجرانيتية الصخرية المرتفعة التي تُبنى فوقها التحصينات، وهو ما يطابق الجذر العربي (قَلْعَة) أي الحصن الممتنع في قمة جبل أو صخرة.",
+      "proof_en": "Geographical Proof: (Kallio) refers to elevated granite bedrock hills ideal for defense, matching the Arabic (Qal'a) meaning a fortress perched on a high crag."
+    },
+    "korpi": {
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Korpi) الغابات المظلمة الكثيفة والمستنقعات غير المأهولة، وهو ما يطابق دلالة الجذر العربي (قَفْر) أي الأرض البرية الخالية الموحشة.",
+      "proof_en": "Geographical Proof: (Korpi) denotes dense, uninhabited wilderness forests, matching the Arabic (Qafr) meaning desolate, uninhabited wild terrain."
+    }
+  }
+
   ]
 }
