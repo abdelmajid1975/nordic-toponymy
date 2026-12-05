@@ -448,7 +448,77 @@
       "proof_ar": "البرهنة الجغرافية: تقع مدينة (Tromsø) النرويجية على جزيرة قطبية (حيث تشير Ø إلى الجزيرة)، ويرتبط جذرها بالتيارات المائية المحيطة والتضاريس البارزة في أقصى الشمال.",
       "proof_en": "Geographical Proof: The Norwegian city (Tromsø) sits on an Arctic island (denoted by the suffix Ø), reflecting surrounding sea currents and prominent northern coastal terrain.",
       "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (Trums) مضافاً إليها اللاحقة (ey) من الجرمانية البدائية (*awjō: جزيرة/ملاذ مائي)، والتي تطابق الجذر العربي (أوي: الملاذ والمكان المحاط بالماء).",
-      "etymology_en": "Historical Etymology: From Old Norse (Trums) plus (ey), derived from Proto-Germanic (*awjō, 'island/water haven'), which aligns closely with the Arabic root (Awi: sheltered haven)."
+      "etymology_en": "Historical Etymology: From Old Norse (Trums) plus (ey), derived from Proto-Germanic (*awjō, 'island/water haven'), which aligns closely with the Arabic root (Awi: sheltered haven).",
+          "salmi": {
+      "primary_root": "سلم",
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الفنلندية (Salmi) إلى المضيق المائي الضيق الذي يفصل بين ضفتين أو جزيرتين، وهو ما يطابق تماماً دلالة الجذر العربي (سلم) أي الممر الضيق النافذ بين جانبين.",
+      "proof_en": "Geographical Proof: The Finnish suffix (Salmi) denotes a narrow strait or sound separating two shores, directly matching the Arabic root (Salm) for a narrow passage between two sides.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*salmi) ومن الأورالية البدائية (*śalme) بمعنى المضيق أو المعبر المائي، وتحتفظ بتطابق صامتي ثلاثي تام (S-L-M) مع الجذر العربي (سلم).",
+      "etymology_en": "Historical Etymology: Derived from Proto-Finnic (*salmi) and Proto-Uralic (*śalme, 'strait/sound'), preserving an exact triliteral consonantal match (S-L-M) with the Arabic root (Salm)."
+    },
+    "mäki": {
+      "primary_root": "مكأ",
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Mäki) التلال والمرتفعات الأرضية في فنلندا، وتطابق في هيكلها الصامتي الجذر العربي (مكأ) الدال على المرتفع أو الحفرة في التل، مع إمالة الوسط (Ä) وفق القانون السادس.",
+      "proof_en": "Geographical Proof: The Finnish suffix (Mäki) describes hills and elevated terrain, matching the Arabic root (Maka') for a hill or hollow, with vowel fronting (Ä) under Law 6.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*mäki) ومن الأورالية البدائية (*mäke) بمعنى التل أو المرتفع، وتتقارب في بنيتها الصامتية (M-K) مع الجذر العربي (مكأ).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Finnic (*mäki) and Proto-Uralic (*mäke, 'hill/elevation'), aligning in its consonantal skeleton (M-K) with the Arabic root (Maka')."
+    },
+    "berg": {
+      "primary_root": "برج",
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الإسكندنافية (Berg) إلى الجبل أو الكتلة الصخرية الشاهقة، وهو ما يطابق الجذر العربي (برج) الدال على المرتفع البارز والحصن العالي، مع تبادل الباء (B ↔ P) وتليين الجيم إلى (G).",
+      "proof_en": "Geographical Proof: The Scandinavian suffix (Berg) denotes a mountain or rocky mass, matching the Arabic root (Burj) for a prominent height or tower, via labial alignment and velar shift (G).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (berg / bjarg) ومن الجرمانية البدائية (*bergaz) من الجذر (*bʰerǵʰ-: يرتفع)، وهو ما يطابق الجذر العربي (برج: العلو والارتفاع).",
+      "etymology_en": "Historical Etymology: From Old Norse (berg) and Proto-Germanic (*bergaz, PIE *bʰerǵʰ- 'to rise/high'), exhibiting a direct consonantal and semantic match with Arabic (Burj: height/tower)."
+    },
+    "borg": {
+      "primary_root": "برج",
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Borg) كما في Göteborg الحصون والقلاع المشيدة على المرتفعات لحماية المدن والسواحل، وهو عين معنى (البرج) في العمران والجغرافيا العربية.",
+      "proof_en": "Geographical Proof: The suffix (Borg), as in Göteborg, denotes fortresses and castles built on heights to defend cities and coasts, matching the Arabic concept of (Burj: citadel/tower).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (borg) ومن الجرمانية البدائية (*burgz) بمعنى الحصن المرتفع أو المدينة المسورة، وتطابق الجذر الثلاثي العربي (برج) في الصوامت والدلالة.",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (borg) and Proto-Germanic (*burgz, 'fortified height/citadel'), preserving a triliteral consonantal and semantic match with Arabic (Burj)."
+    },
+    "vik": {
+      "primary_root": "فج",
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Vik / Vík) كما في Reykjavik إلى الخليج الصغير أو الفجوة البحرية الداخلة في اليابسة، وهو ما يطابق الجذر العربي (فج) الدال على الشق والانفراج بين جانبين.",
+      "proof_en": "Geographical Proof: The suffix (Vik / Vík), as in Reykjavik, denotes a small bay or coastal inlet cutting into land, matching the Arabic root (Fajj) for a cleft or opening between two sides.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (vík) ومن الجرمانية البدائية (*wīkō) بمعنى المنعطف أو الخليج الساحلي، وتتقارب في هيكلها الصامتي (V-K) مع الجذر العربي (فج) بعد تحول الفاء والجيم.",
+      "etymology_en": "Historical Etymology: From Old Norse (vík) and Proto-Germanic (*wīkō, 'bay/inlet'), aligning in consonantal skeleton (V-K) with the Arabic root (Fajj) via labial and velar shifts."
+    },
+    "dal": {
+      "primary_root": "دور",
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Dal) الأودية والمنخفضات الممتدة بين الجبال في النرويج والسويد، وتطابق الجذر العربي (دور) الدال على المنخفض المستدير، وفق القانون الثالث (الدال) والخامس (تبادل اللام والراء).",
+      "proof_en": "Geographical Proof: The suffix (Dal) describes valleys and depressions between mountains in Norway and Sweden, matching the Arabic root (Dawr) for a circular basin, under Laws 3 and 5 (L/R shift).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (dalr) ومن الجرمانية البدائية (*dalaz) بمعنى الوادي أو المنخفض، وتلتقي عبر القلب المكاني للسوائل (L ↔ R) مع الجذر العربي (دور: المنخفض).",
+      "etymology_en": "Historical Etymology: From Old Norse (dalr) and Proto-Germanic (*dalaz, 'valley/depression'), converging via liquid interchange (L ↔ R) with the Arabic root (Dawr: low basin)."
+    },
+    "häme": {
+      "primary_root": "حمى",
+      "proof_ar": "البرهنة الجغرافية: يشير اسم الإقليم الفنلندي التاريخي (Häme) إلى الموطن الداخلي المحمي بالبحيرات والغابات، وهو ما يطابق دلالة الجذر العربي (حمى) أي الموطن المحمي والمستقر، مع اختزال الحاء إلى (H).",
+      "proof_en": "Geographical Proof: The historical Finnish province name (Häme) refers to an inland homeland sheltered by lakes and forests, matching the Arabic root (Hima) for a protected homeland, with pharyngeal reduction (H).",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*hämä) ومن البلطيقية البدائية (*žemē: الأرض والموطن)، وتطابق في صوامتها ودلالتها الجذر العربي (حمى: الأرض المحمية).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Finnic (*hämä) and Proto-Baltic (*žemē, 'land/homeland'), aligning in consonantal structure and meaning with Arabic (Hima: protected land)."
+    },
+    "kuru": {
+      "primary_root": "خور",
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Kuru) في الفنلندية الأخدود الجبلي الضيق أو الوادي المنحوت بالماء، وهو ما يطابق الجذر العربي (خور) الدال على الشق المائي والمصب المنخفض، مع تحول الخاء إلى (K).",
+      "proof_en": "Geographical Proof: The Finnish term (Kuru) describes a narrow mountain gorge or water-carved ravine, matching the Arabic root (Khawr) for a water channel or inlet, with uvular shift to (K).",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*kuru) بمعنى الشق العميق أو الممر الضيق بين مرتفعين، وتطابق في هيكلها الصامتي (K-R) الجذر العربي (خور) عبر القانون الأول.",
+      "etymology_en": "Historical Etymology: Derived from Proto-Finnic (*kuru, 'deep cleft/gorge'), matching the Arabic root (Khawr) in its consonantal skeleton (K-R) under Law 1."
+    },
+    "kumpu": {
+      "primary_root": "كوم",
+      "proof_ar": "البرهنة الجغرافية: تشير كلمة (Kumpu) إلى الرابية المستديرة أو التل الصغير المرتفع وسط السهل، وهو ما يطابق تماماً دلالة الجذر العربي (كوم) أي التل الصغير المتجمع والمرتفع.",
+      "proof_en": "Geographical Proof: The Finnish word (Kumpu) refers to a rounded hillock or small mound rising from a plain, directly matching the Arabic root (Kawm) for a gathered mound or hillock.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*kumpu) بمعنى الانتفاخ الأرضي أو الرابية، وتطابق الجذر العربي (كوم) مع زيادة الصامت الشفوي الأنفي لتثبيت المقطع.",
+      "etymology_en": "Historical Etymology: From Proto-Finnic (*kumpu, 'mound/knoll'), matching the Arabic root (Kawm: hillock) with labial-nasal reinforcement."
+    },
+    "turku": {
+      "primary_root": "نقب",
+      "proof_ar": "البرهنة الجغرافية: تقع مدينة (Turku) عند مصب نهر أورا كأقدم بوابة ومعبر ساحلي في فنلندا، وتتقارب دلالياً مع الجذر العربي (نقب) الدال على الممر والمعبر الحيوي.",
+      "proof_en": "Geographical Proof: Situated at the mouth of the Aura River as Finland's oldest coastal gateway and passage, (Turku) aligns semantically with the Arabic root (Naqb) for a vital pass or route.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية القديمة إلى الكلمة السلافية (*tъrgъ) بمعنى السوق التجاري ومفترق الطرق، وتتقارب في هيكلها الصامتي (T-R-K) مع الجذر العربي (طريق) والمعبر (نقب).",
+      "etymology_en": "Historical Etymology: Derived via Old Finnish from Old East Slavic (*tъrgъ, 'marketplace/crossroads'), paralleling the consonantal skeleton (T-R-K) of Arabic (Tariq: road) and the pass semantics of (Naqb)."
+    }
     }
   }
 }
