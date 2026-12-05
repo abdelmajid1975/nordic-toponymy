@@ -1,227 +1,452 @@
-
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" id="htmlRoot">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nordic Toponymy v2.0</title>
+    <title>المعجم المقارن للطبونيميا الشمالية والعربية | Nord-Arabic Toponymy</title>
+    <link href="https://googleapis.com" rel="stylesheet">
     <style>
         :root {
-            --primary: #1e3a8a; --primary-light: #3b82f6; --secondary: #0f766e;
-            --bg-color: #f8fafc; --card-bg: #ffffff; --text-main: #0f172a;
-            --text-muted: #64748b; --border-color: #e2e8f0; --rule-bg: #f1f5f9;
+            --primary: #15263c;
+            --accent: #2563eb;
+            --bg: #f1f5f9;
+            --card: #ffffff;
+            --success-bg: #dcfce7;
+            --success-text: #166534;
+            --border: #e2e8f0;
         }
-        * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-        body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg-color); color: var(--text-main); line-height: 1.6; }
-        header { background: linear-gradient(135deg, var(--primary) 0%, #172554 100%); color: white; padding: 1.5rem 5%; position: sticky; top: 0; z-index: 100; }
-        .header-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
-        .logo-area h1 { font-size: 1.35rem; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
-        .version-badge { background: var(--primary-light); font-size: 0.75rem; padding: 0.15rem 0.5rem; border-radius: 999px; }
-        .logo-area p { font-size: 0.85rem; color: #cbd5e1; }
-        .lang-btn { background: rgba(255,255,255,0.15); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 0.5rem 1rem; border-radius: 8px; cursor: pointer; font-weight: 600; touch-action: manipulation; }
-        main { max-width: 1200px; margin: 2rem auto; padding: 0 5%; }
-        .controls-panel { background: var(--card-bg); padding: 1.5rem; border-radius: 12px; border: 1px solid var(--border-color); margin-bottom: 2rem; }
-        .search-input { width: 100%; padding: 0.85rem 1.2rem; border: 2px solid var(--border-color); border-radius: 8px; font-size: 1rem; margin-bottom: 1rem; }
-        .filter-buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-        .filter-btn { padding: 0.5rem 1rem; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-main); border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; touch-action: manipulation; }
-        .filter-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
-        .stats-bar { margin-bottom: 1rem; font-size: 0.9rem; color: var(--text-muted); font-weight: 600; }
-        .toponym-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
-        .card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.35rem; display: flex; flex-direction: column; justify-content: space-between; }
-        .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.6rem; gap: 0.5rem; }
-        .place-name { font-size: 1.2rem; font-weight: 700; color: var(--primary); }
-        .origin-badge { font-size: 0.75rem; padding: 0.25rem 0.6rem; border-radius: 6px; font-weight: 700; background: #e0e7ff; color: #3730a3; }
-        .rule-pill { background: var(--rule-bg); border: 1px solid var(--border-color); padding: 0.4rem 0.75rem; border-radius: 6px; font-size: 0.85rem; color: var(--primary); margin-bottom: 0.75rem; }
-        .etymology-text { font-size: 0.95rem; margin-bottom: 1rem; }
-        .card-footer { border-top: 1px solid var(--border-color); padding-top: 0.75rem; display: flex; justify-content: flex-end; }
-        .details-btn { background: transparent; color: var(--primary-light); border: 1px solid var(--primary-light); padding: 0.35rem 0.85rem; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.85rem; touch-action: manipulation; }
-        .modal-overlay { position: fixed; inset: 0; background: rgba(15,23,42,0.6); display: none; justify-content: center; align-items: center; padding: 1rem; z-index: 1000; }
-        .modal-overlay.open { display: flex; }
-        .modal-content { background: var(--card-bg); max-width: 550px; width: 100%; border-radius: 16px; padding: 2rem; position: relative; max-height: 90vh; overflow-y: auto; }
-        .close-modal { position: absolute; top: 1.2rem; inset-inline-end: 1.2rem; background: var(--bg-color); border: 1px solid var(--border-color); width: 34px; height: 34px; border-radius: 50%; font-size: 1.2rem; cursor: pointer; }
-        .modal-title { font-size: 1.4rem; color: var(--primary); margin-bottom: 0.5rem; }
-        .modal-meta { display: flex; gap: 0.75rem; margin-bottom: 1rem; align-items: center; }
-        footer { text-align: center; padding: 2rem 5%; color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid var(--border-color); margin-top: 3rem; }
-        .empty-state { grid-column: 1 / -1; text-align: center; padding: 3rem; background: var(--card-bg); border-radius: 12px; border: 1px dashed var(--border-color); color: var(--text-muted); }
+        * { box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { margin: 0; background-color: var(--bg); color: #1e293b; }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 20px 20px 30px;
+            text-align: center;
+            border-bottom-left-radius: 24px;
+            border-bottom-right-radius: 24px;
+            position: relative;
+        }
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 680px;
+            margin: 0 auto 12px;
+        }
+        .badge {
+            background: rgba(255,255,255,0.15);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        .lang-btn {
+            background: #fef08a;
+            color: #15263c;
+            border: none;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 0.85rem;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        header h1 { margin: 0 0 8px; font-size: 1.45rem; }
+        header p { margin: 0; font-size: 0.88rem; color: #cbd5e1; }
+        .container { max-width: 680px; margin: -15px auto 30px; padding: 0 15px; }
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            border: 1px solid var(--border);
+        }
+        .status-bar {
+            background: var(--success-bg);
+            color: var(--success-text);
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 0.88rem;
+            margin-bottom: 15px;
+        }
+        .search-box { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+        .search-box input {
+            flex: 1 1 200px;
+            min-width: 0;
+            padding: 12px 15px;
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            font-size: 1rem;
+            outline: none;
+            direction: ltr;
+            text-align: left;
+        }
+        .search-box button.btn-primary {
+            flex: 0 0 auto;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        @media (max-width: 420px) { .search-box button.btn-primary { width: 100%; } }
+        .filter-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+        .tab-btn {
+            background: #f1f5f9;
+            border: 1px solid var(--border);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .tab-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+        .directory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+            gap: 8px;
+            max-height: 290px;
+            overflow-y: auto;
+            padding: 4px;
+        }
+        .dir-item {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 8px 10px;
+            text-align: left;
+            direction: ltr;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+        .dir-item:hover, .dir-item.selected {
+            border-color: var(--accent);
+            background: #eff6ff;
+            transform: translateY(-1px);
+        }
+        .dir-name { font-weight: 800; color: var(--primary); font-size: 0.95rem; }
+        .dir-sub { font-size: 0.75rem; color: #64748b; }
+        .part-box {
+            background: #f8fafc;
+            border-inline-start: 4px solid var(--accent);
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+        .match-item {
+            background: white;
+            border: 1px solid var(--border);
+            padding: 10px 12px;
+            border-radius: 10px;
+            margin-top: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+        }
+        .score-pill {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-weight: 800;
+            font-size: 0.85rem;
+        }
+        .speak-btn {
+            background: #fef08a;
+            border: 1px solid #fde047;
+            padding: 5px 10px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+        .law-card { border-bottom: 1px solid var(--border); padding: 12px 0; }
+        .law-card:last-child { border-bottom: none; }
+        .law-rule {
+            background: #f1f5f9;
+            padding: 6px 10px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 700;
+            margin: 6px 0;
+            direction: ltr;
+        }
     </style>
 </head>
 <body>
-    <header>
-        <div class="header-container">
-            <div class="logo-area">
-                <h1><span id="app-title">الطبونيميا النوردية والعربية</span> <span class="version-badge">v2.0</span></h1>
-                <p id="app-subtitle">قاعدة بيانات تفاعلية لدليل الأماكن، اللواحق النوردية، الجذور العربية، ومختبر التحليل</p>
-            </div>
-            <button type="button" id="lang-toggle" class="lang-btn">🌐 <span id="lang-btn-text">English</span></button>
-        </div>
-    </header>
-    <main>
-        <section class="controls-panel">
-            <input type="text" id="search-input" class="search-input" placeholder="ابحث في الأماكن، اللواحق، الجذور العربية، أو القوانين...">
-            <div class="filter-buttons" id="filter-container">
-                <button type="button" class="filter-btn active" data-tab="directory" id="tab-directory">دليل الأماكن</button>
-                <button type="button" class="filter-btn" data-tab="suffixes" id="tab-suffixes">اللواحق النوردية</button>
-                <button type="button" class="filter-btn" data-tab="roots" id="tab-roots">الجذور العربية</button>
-                <button type="button" class="filter-btn" data-tab="laws" id="tab-laws">القوانين الصوتية</button>
-                <button type="button" class="filter-btn" data-tab="lab" id="tab-lab" style="border-color:#0f766e;color:#0f766e;">🧪 مختبر التحليل</button>
-            </div>
-        </section>
-        <div class="stats-bar"><span id="results-count">جاري تحميل البيانات...</span></div>
-        <section class="toponym-grid" id="toponym-grid"></section>
-    </main>
-    <div class="modal-overlay" id="detail-modal">
-        <div class="modal-content">
-            <button type="button" class="close-modal" id="close-modal-btn">×</button>
-            <h2 class="modal-title" id="modal-title"></h2>
-            <div class="modal-meta">
-                <span class="origin-badge" id="modal-badge"></span>
-                <span class="origin-badge" id="modal-region" style="background:#dcfce7;color:#166534;display:none;"></span>
-            </div>
-            <div class="modal-body" id="modal-body"></div>
+
+<header>
+    <div class="top-bar">
+        <span class="badge">v2.0 • Nord-Arabic Toponymy</span>
+        <button class="lang-btn" onclick="toggleLanguage()" id="langToggleBtn">🌐 English</button>
+    </div>
+    <h1 id="appTitle">المعجم المقارن للطبونيميا الشمالية والعربية</h1>
+    <p id="appSubtitle">تحليل أسماء الأماكن في فنلندا والسويد والنرويج وأيسلندا وبلاد السامي</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <div id="status" class="status-bar">⏳ جاري تحميل القاعدة الطبونيمية...</div>
+        <div class="search-box">
+            <input type="text" id="placeInput" placeholder="اكتب اسم مكان (Rovaniemi, Fjord, Kamppi)...">
+            <button class="btn-primary" onclick="runAnalysis()" id="analyzeBtn">تحليل</button>
         </div>
     </div>
-    <footer><p id="footer-text">Nordic Toponymy v2.0 — Connected to data.json</p></footer>
-    <script>
-        let db = { laws: [], nordic_suffixes: {}, arabic_roots: [], toponym_directory: [] };
-        let currentLang = 'ar', currentTab = 'directory', searchQuery = '';
-        const ui = {
-            ar: { title: "الطبونيميا النوردية والعربية", subtitle: "قاعدة بيانات تفاعلية لدليل الأماكن، اللواحق النوردية، الجذور العربية، ومختبر التحليل", langBtn: "English", placeholder: "ابحث باسم المكان، اللاحقة، الجذر العربي، أو القانون...", tabs: { directory: "دليل الأماكن", suffixes: "اللواحق النوردية", roots: "الجذور العربية", laws: "القوانين الصوتية", lab: "🧪 مختبر التحليل" }, detailsBtn: "التفاصيل ←", empty: "لم يتم العثور على نتائج مطابقة.", loading: "جاري تحميل قاعدة البيانات...", error: "تعذر تحميل data.json", count: (n) => "عرض " + n + " عنصر" },
-            en: { title: "Nordic & Arabic Toponymy", subtitle: "Interactive database of place directory, Nordic suffixes, Arabic roots & word lab", langBtn: "العربية", placeholder: "Search place directory, suffixes, Arabic roots, or laws...", tabs: { directory: "Place Directory", suffixes: "Nordic Suffixes", roots: "Arabic Roots", laws: "Phonetic Laws", lab: "🧪 Word Lab" }, detailsBtn: "Details →", empty: "No matching items found.", loading: "Loading database...", error: "Could not load data.json", count: (n) => "Showing " + n + " items" }
-        };
-        const gridEl = document.getElementById('toponym-grid'), countEl = document.getElementById('results-count'), searchInput = document.getElementById('search-input'), modalOverlay = document.getElementById('detail-modal');
 
-        async function loadDatabase() {
-            countEl.textContent = ui[currentLang].loading;
-            try {
-                const res = await fetch('./data.json?v=' + Date.now());
-                if (!res.ok) throw new Error('HTTP ' + res.status);
-                db = await res.json();
-                render();
-            } catch (err) {
-                gridEl.innerHTML = '<div class="empty-state">' + ui[currentLang].error + '</div>';
-                countEl.textContent = "0";
-            }
-        }
+    <div id="resultsArea"></div>
 
-        function findPhoneticMatches(meaningEn, meaningAr, nordicWord) {
-            const stop = ['suffix', 'the', 'of', 'and', 'or', 'in', 'a', 'an', 'small', 'large', 'old', 'city', 'historical', 'town', 'cognate'];
-            const enW = (meaningEn || '').toLowerCase().replace(/[^a-z\s]/g, '').split(/\s+/).filter(w => w.length > 2 && !stop.includes(w));
-            const arW = (meaningAr || '').replace(/[^\u0600-\u06FF\s]/g, '').split(/\s+/).filter(w => w.length > 2 && w !== 'يقابلها');
-            return (db.arabic_roots || []).filter(r => {
-                const rAll = (r.root + ' ' + r.translit + ' ' + r.meaning_en + ' ' + r.meaning_ar).toLowerCase();
-                return enW.some(w => rAll.includes(w)) || arW.some(w => rAll.includes(w));
-            }).map(m => {
-                const laws = [], root = m.root || '', nw = (nordicWord || '').toLowerCase();
-                if (/[حعغخ]/.test(root) && db.laws[0]) laws.push(db.laws[0]);
-                if (/ب/.test(root) && /[pvwf]/.test(nw) && db.laws[1]) laws.push(db.laws[1]);
-                if (/[صضطظ]/.test(root) && db.laws[2]) laws.push(db.laws[2]);
-                if (!laws.length && db.laws[3]) laws.push(db.laws[3]);
-                return { rootObj: m, laws: laws };
-            });
-        }
-        function render() {
-            const t = ui[currentLang], q = searchQuery.toLowerCase().trim();
-            document.getElementById('tab-directory').textContent = t.tabs.directory + ' (' + (db.toponym_directory || []).length + ')';
-            document.getElementById('tab-suffixes').textContent = t.tabs.suffixes + ' (' + Object.keys(db.nordic_suffixes || {}).length + ')';
-            document.getElementById('tab-roots').textContent = t.tabs.roots + ' (' + (db.arabic_roots || []).length + ')';
-            document.getElementById('tab-laws').textContent = t.tabs.laws + ' (' + (db.laws || []).length + ')';
-            document.getElementById('tab-lab').textContent = t.tabs.lab;
+    <div class="card">
+        <h3 style="margin-top:0; color: var(--primary);" id="dirTitle">🗺️ لائحة المعالم والمدن الشمالية (اضغط للتحليل الفوري)</h3>
+        <div class="filter-tabs" id="regionTabs"></div>
+        <div class="directory-grid" id="directoryGrid"></div>
+    </div>
 
-            let items = [];
-            if (currentTab === 'directory') {
-                items = (db.toponym_directory || []).filter(x => (x.name + ' ' + x.region + ' ' + x.type_ar + ' ' + x.type_en).toLowerCase().includes(q));
-                countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map((x, i) => {
-                    const m = findPhoneticMatches(x.type_en, x.type_ar, x.name);
-                    const lbl = currentLang === 'ar' ? 'المرادف العربي:' : 'Arabic Cognate:';
-                    const badge = m.length ? '<div class="rule-pill" style="margin-top:0.5rem;">🔗 ' + lbl + ' <strong>' + m[0].rootObj.root + '</strong> (' + m[0].rootObj.translit + ')</div>' : '';
-                    return '<article class="card"><div><div class="card-header"><h3 class="place-name">' + x.name + '</h3><span class="origin-badge">' + x.region + '</span></div><p class="etymology-text">' + (currentLang === 'ar' ? x.type_ar : x.type_en) + '</p>' + badge + '</div><div class="card-footer"><button type="button" class="details-btn" data-type="directory" data-idx="' + i + '">' + t.detailsBtn + '</button></div></article>';
-                }).join('') : '<div class="empty-state">' + t.empty + '</div>';
-            } else if (currentTab === 'suffixes') {
-                const entries = Object.entries(db.nordic_suffixes || {}).filter(([k, v]) => (k + ' ' + v.meaning_ar + ' ' + v.meaning_en + ' ' + v.region_ar + ' ' + v.region_en).toLowerCase().includes(q));
-                countEl.textContent = t.count(entries.length);
-                gridEl.innerHTML = entries.length ? entries.map(([k, v]) => {
-                    const m = findPhoneticMatches(v.meaning_en, v.meaning_ar, k);
-                    const lbl = currentLang === 'ar' ? 'الجذر العربي:' : 'Arabic Root:';
-                    const badge = m.length ? '<div class="rule-pill" style="margin-top:0.5rem;">🔗 ' + lbl + ' <strong>' + m[0].rootObj.root + '</strong> (' + m[0].rootObj.translit + ')</div>' : '';
-                    return '<article class="card"><div><div class="card-header"><h3 class="place-name">-' + k + '</h3><span class="origin-badge">' + (currentLang === 'ar' ? v.region_ar : v.region_en) + '</span></div><p class="etymology-text">' + (currentLang === 'ar' ? v.meaning_ar : v.meaning_en) + '</p>' + badge + '</div><div class="card-footer"><button type="button" class="details-btn" data-type="suffixes" data-key="' + k + '">' + t.detailsBtn + '</button></div></article>';
-                }).join('') : '<div class="empty-state">' + t.empty + '</div>';
-            } else if (currentTab === 'roots') {
-                items = (db.arabic_roots || []).filter(x => (x.root + ' ' + x.translit + ' ' + x.meaning_ar + ' ' + x.meaning_en).toLowerCase().includes(q));
-                countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map((x, i) => '<article class="card"><div><div class="card-header"><h3 class="place-name">' + x.root + '</h3><span class="origin-badge">' + x.translit + '</span></div><p class="etymology-text">' + (currentLang === 'ar' ? x.meaning_ar : x.meaning_en) + '</p></div><div class="card-footer"><button type="button" class="details-btn" data-type="roots" data-idx="' + i + '">' + t.detailsBtn + '</button></div></article>').join('') : '<div class="empty-state">' + t.empty + '</div>';
-            } else if (currentTab === 'laws') {
-                items = (db.laws || []).filter(x => (x.name_ar + ' ' + x.name_en + ' ' + x.rule + ' ' + x.desc_ar + ' ' + x.desc_en).toLowerCase().includes(q));
-                countEl.textContent = t.count(items.length);
-                gridEl.innerHTML = items.length ? items.map(x => '<article class="card"><div><div class="card-header"><h3 class="place-name">' + (currentLang === 'ar' ? x.name_ar : x.name_en) + '</h3><span class="origin-badge">#' + x.id + '</span></div><div class="rule-pill" style="direction:ltr;text-align:center;">' + x.rule + '</div><p class="etymology-text">' + (currentLang === 'ar' ? x.desc_ar : x.desc_en) + '</p></div></article>').join('') : '<div class="empty-state">' + t.empty + '</div>';
-            } else if (currentTab === 'lab') {
-                countEl.textContent = currentLang === 'ar' ? 'أدخل أي اسم مكان نوردي مركب أو جذر عربي لتفكيكه وتحليله' : 'Enter any Nordic place name or Arabic root to analyze';
-                const btnLbl = currentLang === 'ar' ? 'تحليل الكلمة 🔍' : 'Analyze Word 🔍';
-                const ph = currentLang === 'ar' ? 'مثال: Rovaniemi, Saarijärvi, Reykjavik, Fjord, قفر...' : 'Example: Rovaniemi, Saarijärvi, Reykjavik, Fjord...';
-                gridEl.innerHTML = '<div style="grid-column:1/-1;background:var(--card-bg);padding:1.5rem;border-radius:12px;border:1px solid var(--border-color);"><div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-bottom:1rem;"><input type="text" id="lab-input" class="search-input" style="margin:0;flex:1;min-width:220px;" placeholder="' + ph + '" value="' + (window._lastLabWord || '') + '"><button type="button" id="lab-run-btn" class="filter-btn active" style="padding:0.85rem 1.5rem;">' + btnLbl + '</button></div><div id="lab-output"></div></div>';
-                document.getElementById('lab-run-btn').addEventListener('click', runLabAnalysis);
-                document.getElementById('lab-input').addEventListener('keydown', (e) => { if (e.key === 'Enter') runLabAnalysis(); });
-                if (window._lastLabWord) runLabAnalysis();
-            }
-            window._currentList = items;
-        }
-        function buildComparisonHtml(matches) {
-            if (!matches.length) return '<p style="color:var(--text-muted);">' + (currentLang === 'ar' ? 'لا يوجد مرادف مباشر مسجل في الجذور.' : 'No direct cognate matched.') + '</p>';
-            return matches.map(m => '<div style="background:var(--rule-bg);padding:1rem;border-radius:10px;margin-top:0.75rem;border:1px solid var(--border-color);"><div style="font-weight:700;color:var(--primary);font-size:1.1rem;">🔗 ' + m.rootObj.root + ' (' + m.rootObj.translit + ')</div><p style="margin:0.3rem 0;">' + (currentLang === 'ar' ? m.rootObj.meaning_ar : m.rootObj.meaning_en) + '</p>' + m.laws.map(l => '<div style="margin-top:0.5rem;padding-top:0.5rem;border-top:1px dashed var(--border-color);font-size:0.9rem;"><span style="color:var(--secondary);font-weight:700;">⚖️ ' + (currentLang === 'ar' ? l.name_ar : l.name_en) + '</span><div style="font-family:monospace;color:var(--primary);margin:0.2rem 0;direction:ltr;">' + l.rule + '</div><div style="color:var(--text-muted);">' + (currentLang === 'ar' ? l.desc_ar : l.desc_en) + '</div></div>').join('') + '</div>').join('');
-        }
+    <div class="card">
+        <h3 style="margin-top:0; color: var(--primary);" id="lawsTitle">📖 القوانين السبعة للتحول الصوتي</h3>
+        <div id="lawsContainer"></div>
+    </div>
+</div>
+<script src="analyzer.js"></script>
+<script>
+    let engine = null;
+    let appData = null;
+    let currentLang = 'ar';
+    let currentFilter = 'ALL';
+    let lastAnalyzedWord = '';
 
-        function runLabAnalysis() {
-            const raw = (document.getElementById('lab-input').value || '').trim();
-            window._lastLabWord = raw;
-            const out = document.getElementById('lab-output');
-            if (!raw) { out.innerHTML = '<p style="color:var(--text-muted);">' + (currentLang === 'ar' ? 'اكتب كلمة للبدء.' : 'Type a word to start.') + '</p>'; return; }
-            const w = raw.toLowerCase(), parts = [];
-            (db.toponym_directory || []).forEach(x => { if (w.includes(x.name.toLowerCase()) || x.name.toLowerCase().includes(w)) parts.push({ part: x.name, role: currentLang === 'ar' ? 'مدخل جغرافي' : 'Matched Toponym', meaning: currentLang === 'ar' ? x.type_ar : x.type_en, geo: currentLang === 'ar' ? x.geo_evidence_ar : x.geo_evidence_en, matches: findPhoneticMatches(x.type_en, x.type_ar, x.name) }); });
-            Object.entries(db.nordic_suffixes || {}).forEach(([k, v]) => { const cs = k.split('/')[0].trim().toLowerCase(); if (cs.length >= 2 && w.includes(cs) && !parts.some(p => p.part.toLowerCase() === cs)) parts.push({ part: '-' + k, role: currentLang === 'ar' ? 'لاحقة طبونيمية' : 'Toponymic Suffix', meaning: currentLang === 'ar' ? v.meaning_ar : v.meaning_en, geo: currentLang === 'ar' ? v.geo_evidence_ar : v.geo_evidence_en, matches: findPhoneticMatches(v.meaning_en, v.meaning_ar, cs) }); });
-            (db.arabic_roots || []).forEach(r => { if (raw.includes(r.root) || r.translit.toLowerCase().includes(w)) parts.push({ part: r.root + ' (' + r.translit + ')', role: currentLang === 'ar' ? 'جذر عربي' : 'Arabic Root', meaning: currentLang === 'ar' ? r.meaning_ar : r.meaning_en, geo: '', matches: [] }); });
-            if (!parts.length) { out.innerHTML = '<div class="empty-state">' + (currentLang === 'ar' ? 'لا توجد مطابقة لـ "' + raw + '"' : 'No match for "' + raw + '"') + '</div>'; return; }
-            out.innerHTML = parts.map(p => {
-                const gH = p.geo ? '<div style="background:#ecfdf5;border:1px solid #a7f3d0;padding:0.85rem;border-radius:8px;margin-top:0.6rem;color:#064e3b;font-size:0.9rem;"><strong>🌍 ' + (currentLang === 'ar' ? 'الدليل الجغرافي:' : 'Geo Evidence:') + '</strong> ' + p.geo + '</div>' : '';
-                return '<div style="border:1px solid var(--border-color);border-radius:10px;padding:1.2rem;margin-top:1rem;background:var(--bg-color);"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;"><span style="font-size:1.25rem;font-weight:700;color:var(--primary);">🧩 ' + p.part + '</span><span class="origin-badge">' + p.role + '</span></div><p style="font-weight:600;">' + p.meaning + '</p>' + gH + (p.matches.length ? buildComparisonHtml(p.matches) : '') + '</div>';
-            }).join('');
+    const uiText = {
+        ar: {
+            langBtn: "🌐 English",
+            title: "المعجم المقارن للطبونيميا الشمالية والعربية",
+            subtitle: "تحليل أسماء الأماكن في فنلندا والسويد والنرويج وأيسلندا وبلاد السامي",
+            placeholder: "اكتب اسم مكان (Rovaniemi, Fjord, Kamppi)...",
+            analyzeBtn: "تحليل",
+            dirTitle: "🗺️ لائحة المعالم والمدن الشمالية (اضغط للتحليل الفوري)",
+            lawsTitle: "📖 القوانين السبعة للتحول الصوتي",
+            speakNordic: "🔊 نطق الاسم الشمالي",
+            compoundMsg: "🧩 اسم مركب تم تفكيكه تلقائياً:",
+            prefixLabel: "1. المقطع الأول",
+            suffixLabel: "2. اللاحقة الجغرافية",
+            singleLabel: "تحليل الجذر المفرد",
+            skelLabel: "الهيكل",
+            noMatch: "لا يوجد جذر مطابق بنسبة تتجاوز 65%."
+        },
+        en: {
+            langBtn: "🌐 العربية",
+            title: "Nord-Arabic Comparative Toponymy",
+            subtitle: "Phonetic & Semantic Analysis of Place Names in Finland, Sweden, Norway, Iceland & Sápmi",
+            placeholder: "Enter a place name (Rovaniemi, Fjord, Kamppi)...",
+            analyzeBtn: "Analyze",
+            dirTitle: "🗺️ Interactive Nordic Toponyms Directory (Click any name)",
+            lawsTitle: "📖 The Seven Laws of Phonetic Shift",
+            speakNordic: "🔊 Pronounce Nordic Name",
+            compoundMsg: "🧩 Compound toponym automatically split:",
+            prefixLabel: "1. First Component",
+            suffixLabel: "2. Geographical Suffix",
+            singleLabel: "Single Root Analysis",
+            skelLabel: "Skeleton",
+            noMatch: "No matching root above 65% threshold."
         }
+    };
 
-        gridEl.addEventListener('click', (e) => {
-            const btn = e.target.closest('.details-btn');
-            if (!btn) return;
-            const type = btn.dataset.type;
-            if (type === 'directory') {
-                const x = window._currentList[btn.dataset.idx], gT = currentLang === 'ar' ? x.geo_evidence_ar : x.geo_evidence_en;
-                document.getElementById('modal-title').textContent = x.name; document.getElementById('modal-badge').textContent = x.region;
-                const gB = gT ? '<div style="background:#ecfdf5;border:1px solid #a7f3d0;padding:1rem;border-radius:10px;margin-top:0.75rem;"><strong style="color:#065f46;display:block;margin-bottom:0.35rem;">🌍 ' + (currentLang === 'ar' ? 'الدليل الجغرافي والطبوغرافي:' : 'Geo Evidence:') + '</strong><p style="margin:0;color:#064e3b;font-size:0.95rem;">' + gT + '</p></div>' : '';
-                document.getElementById('modal-body').innerHTML = '<p><strong>' + (currentLang === 'ar' ? 'الدلالة:' : 'Meaning:') + '</strong> ' + (currentLang === 'ar' ? x.type_ar : x.type_en) + '</p>' + gB + '<h4 style="margin-top:1.2rem;color:var(--primary);">' + (currentLang === 'ar' ? 'التحليل الصوتي المقارن:' : 'Phonetic Analysis:') + '</h4>' + buildComparisonHtml(findPhoneticMatches(x.type_en, x.type_ar, x.name));
-            } else if (type === 'suffixes') {
-                const k = btn.dataset.key, v = db.nordic_suffixes[k], gT = currentLang === 'ar' ? v.geo_evidence_ar : v.geo_evidence_en;
-                document.getElementById('modal-title').textContent = '-' + k; document.getElementById('modal-badge').textContent = currentLang === 'ar' ? v.region_ar : v.region_en;
-                const gB = gT ? '<div style="background:#ecfdf5;border:1px solid #a7f3d0;padding:1rem;border-radius:10px;margin-top:0.75rem;"><strong style="color:#065f46;display:block;margin-bottom:0.35rem;">🌍 ' + (currentLang === 'ar' ? 'الدليل الجغرافي والطبوغرافي:' : 'Geo Evidence:') + '</strong><p style="margin:0;color:#064e3b;font-size:0.95rem;">' + gT + '</p></div>' : '';
-                document.getElementById('modal-body').innerHTML = '<p><strong>' + (currentLang === 'ar' ? 'الدلالة:' : 'Meaning:') + '</strong> ' + (currentLang === 'ar' ? v.meaning_ar : v.meaning_en) + '</p>' + gB + '<h4 style="margin-top:1.2rem;color:var(--primary);">' + (currentLang === 'ar' ? 'التحليل الصوتي المقارن:' : 'Phonetic Analysis:') + '</h4>' + buildComparisonHtml(findPhoneticMatches(v.meaning_en, v.meaning_ar, k));
-            } else if (type === 'roots') {
-                const x = window._currentList[btn.dataset.idx];
-                document.getElementById('modal-title').textContent = x.root + ' (' + x.translit + ')'; document.getElementById('modal-badge').textContent = currentLang === 'ar' ? 'جذر عربي' : 'Arabic Root';
-                document.getElementById('modal-body').innerHTML = '<p><strong>العربية:</strong> ' + x.meaning_ar + '</p><p><strong>English:</strong> ' + x.meaning_en + '</p>';
-            }
-            modalOverlay.classList.add('open');
+    function speakText(text, lang) {
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = lang;
+            utterance.rate = 0.9;
+            window.speechSynthesis.speak(utterance);
+        }
+    }
+
+    function toggleLanguage() {
+        currentLang = currentLang === 'ar' ? 'en' : 'ar';
+        const root = document.getElementById('htmlRoot');
+        root.lang = currentLang;
+        root.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+
+        const t = uiText[currentLang];
+        document.getElementById('langToggleBtn').textContent = t.langBtn;
+        document.getElementById('appTitle').textContent = t.title;
+        document.getElementById('appSubtitle').textContent = t.subtitle;
+        document.getElementById('placeInput').placeholder = t.placeholder;
+        document.getElementById('analyzeBtn').textContent = t.analyzeBtn;
+        document.getElementById('dirTitle').textContent = t.dirTitle;
+        document.getElementById('lawsTitle').textContent = t.lawsTitle;
+
+        updateStatusBar();
+        renderTabs();
+        renderDirectory();
+        renderLaws();
+        if (lastAnalyzedWord) runAnalysis();
+    }
+
+    function updateStatusBar() {
+        if (!appData) return;
+        const rCount = appData.arabic_roots.length;
+        const sCount = Object.keys(appData.nordic_suffixes).length;
+        const dCount = appData.toponym_directory.length;
+        document.getElementById('status').innerHTML = currentLang === 'ar'
+            ? `✅ القاعدة جاهزة (${dCount} معلم جغرافي • ${rCount} جذر عربي • ${sCount} لاحقة)`
+            : `✅ Database Ready (${dCount} Toponyms • ${rCount} Arabic Roots • ${sCount} Suffixes)`;
+    }
+
+    fetch('data.json')
+        .then(res => res.json())
+        .then(data => {
+            appData = data;
+            engine = new NordicToponymEngine(data, 65.0);
+            updateStatusBar();
+            renderTabs();
+            renderDirectory();
+            renderLaws();
+        })
+        .catch(() => {
+            document.getElementById('status').style.background = '#fee2e2';
+            document.getElementById('status').style.color = '#991b1b';
+            document.getElementById('status').textContent = '❌ خطأ في تحميل ملف data.json. تأكد من صحة الأقواس.';
         });
+    function renderTabs() {
+        if (!appData) return;
+        const total = appData.toponym_directory.length;
+        const regions = ['ALL', 'Finland', 'Sweden', 'Norway', 'Iceland', 'Sámi Land'];
+        const labelsAr = { 'ALL': `الكل (${total})`, 'Finland': 'فنلندا', 'Sweden': 'السويد', 'Norway': 'النرويج', 'Iceland': 'أيسلندا', 'Sámi Land': 'بلاد السامي' };
+        const labelsEn = { 'ALL': `All (${total})`, 'Finland': 'Finland', 'Sweden': 'Sweden', 'Norway': 'Norway', 'Iceland': 'Iceland', 'Sámi Land': 'Sápmi' };
 
-        document.getElementById('lang-toggle').addEventListener('click', () => {
-            currentLang = currentLang === 'ar' ? 'en' : 'ar'; const t = ui[currentLang];
-            document.documentElement.lang = currentLang; document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr'; document.body.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
-            document.getElementById('app-title').textContent = t.title; document.getElementById('app-subtitle').textContent = t.subtitle; document.getElementById('lang-btn-text').textContent = t.langBtn; searchInput.placeholder = t.placeholder;
-            render();
+        const tabsDiv = document.getElementById('regionTabs');
+        tabsDiv.innerHTML = '';
+        regions.forEach(reg => {
+            const btn = document.createElement('button');
+            btn.className = `tab-btn ${currentFilter === reg ? 'active' : ''}`;
+            btn.textContent = currentLang === 'ar' ? labelsAr[reg] : labelsEn[reg];
+            btn.onclick = () => { currentFilter = reg; renderTabs(); renderDirectory(); };
+            tabsDiv.appendChild(btn);
         });
-        searchInput.addEventListener('input', (e) => { searchQuery = e.target.value; render(); });
-        document.getElementById('filter-container').addEventListener('click', (e) => {
-            const btn = e.target.closest('.filter-btn'); if (!btn) return;
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active'); currentTab = btn.dataset.tab; render();
+    }
+
+    function renderDirectory() {
+        if (!appData) return;
+        const grid = document.getElementById('directoryGrid');
+        grid.innerHTML = '';
+
+        const filtered = appData.toponym_directory.filter(item =>
+            currentFilter === 'ALL' || item.region.includes(currentFilter)
+        );
+
+        filtered.forEach(item => {
+            const div = document.createElement('div');
+            div.className = `dir-item ${lastAnalyzedWord === item.name ? 'selected' : ''}`;
+            const subText = currentLang === 'ar' ? item.type_ar : `${item.type_en} (${item.region})`;
+            div.innerHTML = `<div class="dir-name">${item.name}</div><div class="dir-sub">${subText}</div>`;
+            div.onclick = () => {
+                document.getElementById('placeInput').value = item.name;
+                runAnalysis();
+                document.getElementById('resultsArea').scrollIntoView({ behavior: 'smooth' });
+            };
+            grid.appendChild(div);
         });
-        document.getElementById('close-modal-btn').addEventListener('click', () => modalOverlay.classList.remove('open'));
-        modalOverlay.addEventListener('click', (e) => { if (e.target === modalOverlay) modalOverlay.classList.remove('open'); });
-        loadDatabase();
-    </script>
+    }
+
+    function renderLaws() {
+        if (!appData) return;
+        const lawsDiv = document.getElementById('lawsContainer');
+        lawsDiv.innerHTML = '';
+        appData.laws.forEach(law => {
+            const title = currentLang === 'ar' ? `${law.id}. ${law.name_ar}` : `${law.id}. ${law.name_en}`;
+            const desc = currentLang === 'ar' ? law.desc_ar : law.desc_en;
+            lawsDiv.innerHTML += `
+                <div class="law-card">
+                    <div style="font-weight:800; color:var(--primary);">${title}</div>
+                    <div class="law-rule">${law.rule}</div>
+                    <div style="font-size:0.88rem; color:#475569;">${desc}</div>
+                </div>
+            `;
+        });
+    }
+
+    function translateMatchType(typeAr) {
+        if (currentLang === 'ar') return typeAr;
+        if (typeAr.includes('تامة')) return "Exact Phonetic Match (Laws 1, 2, 3)";
+        if (typeAr.includes('القلب')) return "Liquid Metathesis Match (Law 5)";
+        return "Partial Consonant Shift Match";
+    }
+
+    function renderMatchesHtml(matches) {
+        const t = uiText[currentLang];
+        if (!matches || matches.length === 0) {
+            return `<div style="font-size:0.85rem; color:#64748b; margin-top:6px;">${t.noMatch}</div>`;
+        }
+        return matches.map(m => {
+            const meaning = currentLang === 'ar' ? m.meaning_ar : m.meaning_en;
+            const rootTitle = currentLang === 'ar' ? m.root : `${m.root} (${m.translit || ''})`;
+            return `
+                <div class="match-item">
+                    <div>
+                        <strong style="font-size:1.05rem; color:var(--primary);">${rootTitle}</strong>
+                        <span style="font-size:0.85rem; color:#475569;"> — ${meaning}</span>
+                        <div style="font-size:0.78rem; color:#2563eb;">${translateMatchType(m.matchType)}</div>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <span class="score-pill">${m.score}%</span>
+                        <button class="speak-btn" onclick="speakText('${m.root}', 'ar-SA')">🔊</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+    }
+
+    function runAnalysis() {
+        const input = document.getElementById('placeInput').value.trim();
+        if (!input || !engine) return;
+        lastAnalyzedWord = input;
+        renderDirectory();
+
+        const res = engine.analyze(input);
+        const t = uiText[currentLang];
+        const area = document.getElementById('resultsArea');
+
+        let html = `<div class="card">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <h3 style="margin:0; direction:ltr;">${res.toponym}</h3>
+                <button class="speak-btn" onclick="speakText('${res.toponym}', 'fi-FI')">${t.speakNordic}</button>
+            </div>`;
+
+        if (res.isCompound) {
+            const sufMeaning = currentLang === 'ar' ? res.suffix.info.meaning_ar : res.suffix.info.meaning_en;
+            const sufRegion = currentLang === 'ar' ? res.suffix.info.region_ar : res.suffix.info.region_en;
+
+            html += `<div style="margin-top:8px; font-size:0.9rem; color:#166534; font-weight:700;">
+                ${t.compoundMsg} [${res.prefix.text}] + [${res.suffix.text}]
+            </div>`;
+            html += `<div class="part-box">
+                <strong>${t.prefixLabel} (${res.prefix.text})</strong> <span style="font-size:0.8rem; color:#64748b;">[${t.skelLabel}: ${res.prefix.skeleton}]</span>
+                ${renderMatchesHtml(res.prefix.matches)}
+            </div>`;
+            html += `<div class="part-box">
+                <strong>${t.suffixLabel} (${res.suffix.text} — ${sufMeaning})</strong> <span style="font-size:0.8rem; color:#64748b;">[${sufRegion}]</span>
+                ${renderMatchesHtml(res.suffix.matches)}
+            </div>`;
+        } else {
+            html += `<div class="part-box">
+                <strong>${t.singleLabel} (${res.single.text})</strong> <span style="font-size:0.8rem; color:#64748b;">[${t.skelLabel}: ${res.single.skeleton}]</span>
+                ${renderMatchesHtml(res.single.matches)}
+            </div>`;
+        }
+
+        html += `</div>`;
+        area.innerHTML = html;
+    }
+
+    document.getElementById('placeInput').addEventListener('keypress', e => {
+        if (e.key === 'Enter') runAnalysis();
+    });
+</script>
 </body>
 </html>
