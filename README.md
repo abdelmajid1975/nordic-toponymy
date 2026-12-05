@@ -1,9 +1,9 @@
 # 🧭 Nord-Arabic Comparative Toponymy Engine (v2.0)
 ### المعجم المقارن للطبونيميا الشمالية والعربية
 
-* 🌐 **Live Web App | التطبيق التفاعلي:** [https://github.io](https://github.io)
-* 📄 **Research Paper (English):** [https://github.io](https://github.io)
-* 📄 **الورقة البحثية (العربية):** [https://github.io](https://github.io)
+* 🌐 **Live Web App | التطبيق التفاعلي:** [abdelmajid1975.github.io/nordic-toponymy](https://github.io)
+* 📄 **Research Paper (English):** [research-en.pdf](research-en.pdf)
+* 📄 **الورقة البحثية (العربية):** [research-ar.pdf](research-ar.pdf)
 
 ---
 
