@@ -2,6 +2,7 @@ class NordicToponymyEngine {
   constructor(data, minScore = 65.0) {
     this.suffixes = data.nordic_suffixes || {};
     this.arabicRoots = data.arabic_roots || [];
+    this.geoProofs = data.geo_proofs || {};
     this.laws = data.laws || [];
     this.minScore = minScore;
   }
@@ -53,7 +54,7 @@ class NordicToponymyEngine {
 
   normalizeArabic(root) {
     let w = root.replace(/[\u064B-\u065F]/g, '').trim();
-    w = w.replace(/ء/g, '')
+    w = w.replace(/[ءة]/g, '')
          .replace(/[قكغخج]/g, 'K')
          .replace(/[عحهـ]/g, 'H')
          .replace(/[بفو]/g, 'P')
@@ -104,14 +105,22 @@ class NordicToponymyEngine {
   matchPart(part) {
     const norm = this.normalizeNordic(part);
     const nSkel = norm.skeleton;
+    const proofEntry = this.geoProofs[part.toLowerCase()];
+    const preferredRoot = proofEntry ? proofEntry.primary_root : null;
+
     const results = this.arabicRoots
       .map(item => {
         const arSkel = this.normalizeArabic(item.root);
         const sim = this.calculateSimilarity(nSkel, arSkel);
-        return { ...item, score: sim.score, matchType: sim.type };
+        const isPreferred = preferredRoot && item.root === preferredRoot;
+        return { ...item, score: sim.score, matchType: sim.type, isPreferred };
       })
-      .filter(res => res.score >= this.minScore)
-      .sort((a, b) => b.score - a.score)
+      .filter(res => res.score >= this.minScore || res.isPreferred)
+      .sort((a, b) => {
+        if (a.isPreferred && !b.isPreferred) return -1;
+        if (!a.isPreferred && b.isPreferred) return 1;
+        return b.score - a.score;
+      })
       .slice(0, 3);
 
     return { text: part, skeleton: nSkel, laws: norm.laws, matches: results };
