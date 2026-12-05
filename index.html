@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>المعجم المقارن للطبونيميا الشمالية والعربية | Nord-Arabic Toponymy</title>
-  
   <style>
     :root {
       --primary: #15263c;
@@ -15,7 +14,7 @@
       --success-text: #166534;
       --border: #e2e8f0;
     }
-    * { box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif; }
     body { margin: 0; background-color: var(--bg); color: #1e293b; }
     header {
       background-color: var(--primary);
@@ -213,6 +212,21 @@
       <h3 style="margin-top:0; color: var(--primary);" id="lawsTitle">📖 القوانين السبعة للتحول الصوتي</h3>
       <div id="lawsContainer"></div>
     </div>
+
+    <div class="card" style="text-align: center; background: #f8fafc; border-color: #cbd5e1;">
+      <h3 style="margin-top:0; color: var(--primary);" id="paperTitle">📑 الورقة البحثية والمنهجية الأكاديمية</h3>
+      <p style="font-size: 0.88rem; color: #475569; margin-bottom: 14px;" id="paperDesc">
+        اطلع على الدراسة الكاملة، التحليل الإحصائي، والملحق البرمجي لمحرك الطبونيميا المقارن:
+      </p>
+      <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+        <a href="research-ar.pdf" target="_blank" style="text-decoration: none; background: var(--primary); color: white; padding: 8px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem;">
+          📄 تحميل البحث (العربية - PDF)
+        </a>
+        <a href="research-en.pdf" target="_blank" style="text-decoration: none; background: var(--accent); color: white; padding: 8px 16px; border-radius: 10px; font-weight: 700; font-size: 0.85rem;">
+          📄 Download Paper (English - PDF)
+        </a>
+      </div>
+    </div>
   </div>
 
   <script src="analyzer.js"></script>
@@ -232,6 +246,8 @@
       analyzeBtn: "تحليل",
       dirTitle: "🗺 لائحة المعالم والمدن الشمالية (اضغط للتحليل الفوري)",
       lawsTitle: "📖 القوانين السبعة للتحول الصوتي",
+      paperTitle: "📑 الورقة البحثية والمنهجية الأكاديمية",
+      paperDesc: "اطلع على الدراسة الكاملة، التحليل الإحصائي، والملحق البرمجي لمحرك الطبونيميا المقارن:",
       speakNordic: "🔊 نطق الاسم الشمالي",
       compoundMsg: "🧩 اسم مركب تم تفكيكه تلقائياً:",
       prefixLabel: "1. المقطع الأول",
@@ -248,6 +264,8 @@
       analyzeBtn: "Analyze",
       dirTitle: "🗺 Interactive Nordic Toponyms Directory (Click any name)",
       lawsTitle: "📖 The Seven Laws of Phonetic Shift",
+      paperTitle: "📑 Academic Paper & Computational Methodology",
+      paperDesc: "Explore the full comparative study, statistical analysis, and source code appendix:",
       speakNordic: "🔊 Pronounce Nordic Name",
       compoundMsg: "🧩 Compound toponym automatically split:",
       prefixLabel: "1. First Component",
@@ -257,6 +275,7 @@
       noMatch: "No matching root above 65% threshold."
     }
   };
+
   function speakText(text, lang) {
     if ('speechSynthesis' in window) {
       window.speechSynthesis.cancel();
@@ -281,6 +300,8 @@
     document.getElementById('analyzeBtn').textContent = t.analyzeBtn;
     document.getElementById('dirTitle').textContent = t.dirTitle;
     document.getElementById('lawsTitle').textContent = t.lawsTitle;
+    document.getElementById('paperTitle').textContent = t.paperTitle;
+    document.getElementById('paperDesc').textContent = t.paperDesc;
 
     updateStatusBar();
     renderTabs();
@@ -333,6 +354,7 @@
       tabsDiv.appendChild(btn);
     });
   }
+
   function renderDirectory() {
     if (!appData) return;
     const grid = document.getElementById('directoryGrid');
@@ -376,7 +398,6 @@
       `;
     });
   }
-
   function translateMatchType(typeAr) {
     if (currentLang === 'ar') return typeAr;
     if (typeAr.includes('تطابق')) return "Exact Phonetic Match (Laws 1, 2, 3)";
@@ -408,6 +429,7 @@
       `;
     }).join('');
   }
+
   function getGeoProofHtml(res) {
     if (!appData || !appData.geo_proofs) return '';
     const proofs = appData.geo_proofs;
@@ -483,4 +505,3 @@
 </script>
 </body>
 </html>
-
