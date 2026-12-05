@@ -149,7 +149,7 @@
     { "root": "جليد", "translit": "Jalid", "meaning_ar": "ماء متجمد أو نهر جليدي", "meaning_en": "Ice / Glacier" },
     { "root": "ريح", "translit": "Rih", "meaning_ar": "هواء متحرك أو بخار", "meaning_en": "Wind / Steam" },
     { "root": "جاش", "translit": "Jasha", "meaning_ar": "فوران الماء واندفاعه", "meaning_en": "Gushing / Erupting water" },
-      ,{ "root": "بحر", "translit": "Bahr", "meaning_ar": "مسطح مائي واسع", "meaning_en": "Sea / Vast water body" },
+    { "root": "بحر", "translit": "Bahr", "meaning_ar": "مسطح مائي واسع", "meaning_en": "Sea / Vast water body" },
     { "root": "غدير", "translit": "Ghadir", "meaning_ar": "مستنقع ماء عذب", "meaning_en": "Freshwater pond / Pool" },
     { "root": "سيل", "translit": "Sayl", "meaning_ar": "مجرى الماء المندفع", "meaning_en": "Torrent / Rushing stream" },
     { "root": "شط", "translit": "Shatt", "meaning_ar": "ضفة النهر أو البحر", "meaning_en": "Riverbank / Shore" },
