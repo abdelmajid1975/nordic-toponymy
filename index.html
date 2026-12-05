@@ -429,7 +429,6 @@
       `;
     }).join('');
   }
-
   function getGeoProofHtml(res) {
     if (!appData || !appData.geo_proofs) return '';
     const proofs = appData.geo_proofs;
@@ -439,6 +438,34 @@
     if (res.isCompound) {
       keysToCheck.push(res.prefix.text.toLowerCase(), res.suffix.text.toLowerCase());
     }
+
+    for (const k of keysToCheck) {
+      if (proofs[k]) {
+        foundProof = proofs[k];
+        break;
+      }
+    }
+
+    if (!foundProof) return '';
+    const proofText = currentLang === 'ar' ? foundProof.proof_ar : foundProof.proof_en;
+    const etymText = currentLang === 'ar' ? foundProof.etymology_ar : foundProof.etymology_en;
+
+    let outputHtml = `
+      <div style="background:#fefce8; border:1px solid #fde047; border-inline-start:4px solid #eab308; padding:12px; border-radius:8px; margin-top:12px; font-size:0.88rem; color:#713f12;">
+        🧭 <strong>${proofText}</strong>
+      </div>
+    `;
+
+    if (etymText) {
+      outputHtml += `
+        <div style="background:#f0fdf4; border:1px solid #bbf7d0; border-inline-start:4px solid #16a34a; padding:12px; border-radius:8px; margin-top:8px; font-size:0.86rem; color:#14532d;">
+          📜 <strong>${etymText}</strong>
+        </div>
+      `;
+    }
+
+    return outputHtml;
+  }
 
     for (const k of keysToCheck) {
       if (proofs[k]) {
