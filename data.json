@@ -269,126 +269,186 @@
     { "name": "Karasjok", "region": "Sámi Land", "type_ar": "عاصمة ثقافة السامي", "type_en": "Sámi cultural capital" },
     { "name": "Čohkka", "region": "Sámi Land", "type_ar": "قمة جبلية حادة", "type_en": "Sharp mountain peak" }
   ],
-  "geo_proofs": {
+    "geo_proofs": {
     "jarvi": {
       "proof_ar": "البرهنة الجغرافية: تتميز البحيرات الجليدية الفنلندية بحواف صخرية وزوايا منحدرة تحيط بحوض الماء، وهو ما يطابق تماماً دلالة الجذر العربي (جرف) أي حافة الماء المنحدرة والمأكولة بالسيل.",
-      "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a water-eroded bank."
+      "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a water-eroded bank.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*järvi) ومن الأورالية البدائية (*jäkrä) بمعنى بحيرة أو حوض مائي، ويُظهر الهيكل الصامتي الأقدم (J-K-R) تقارباً لافتاً مع الجذور العربية (جرف) و(جور/غور: المنخفض المائي).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Finnic (*järvi) and Proto-Uralic (*jäkrä, 'lake'). The archaic consonantal skeleton (*j-k-r) parallels the Arabic roots (Jurf) and (Jawr/Ghawr: water depression)."
     },
     "saari": {
       "proof_ar": "البرهنة الجغرافية: يتكون الأرخبيل الفنلندي من عشرات الآلاف من الكتل اليابسة المعزولة وسط الماء، وهو عين مفهوم (الجزيرة) في الجغرافيا العربية التي سميت بذلك لانقطاعها وانعزالها عن البر.",
-      "proof_en": "Geographical Proof: The Finnish archipelago consists of thousands of landmasses isolated by water, matching the Arabic concept of (Jazira / Shara) for isolated land surrounded by water."
+      "proof_en": "Geographical Proof: The Finnish archipelago consists of thousands of landmasses isolated by water, matching the Arabic concept of (Jazira / Shara) for isolated land surrounded by water.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*saari) ومن الأورالية البدائية (*saγarɜ) بمعنى أرض معزولة وسط الماء أو المستنقع، وهو ما يطابق دلالة الجذر العربي (شرى) أي الناحية والجانب المنعزل.",
+      "etymology_en": "Historical Etymology: Derived from Proto-Finnic (*saari) and Proto-Uralic (*saγarɜ, 'isolated landmass/island'), aligning semantically and phonetically with the Arabic root (Shara: isolated shore/side)."
     },
     "fjord": {
       "proof_ar": "البرهنة الجغرافية: الفيورد النرويجي هو شق صخري عميق وضيق نحتته الأنهار الجليدية وغمره ماء البحر، وهو الوصف الدقيق للجذر العربي (فرجة) أي الشق الفسيح بين جبلين.",
-      "proof_en": "Geographical Proof: A Norwegian fjord is a deep, narrow cleft carved by glaciers and flooded by the sea, accurately matching the Arabic root (Furja) denoting a deep cleft between mountains."
+      "proof_en": "Geographical Proof: A Norwegian fjord is a deep, narrow cleft carved by glaciers and flooded by the sea, accurately matching the Arabic root (Furja) denoting a deep cleft between mountains.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (fjǫrðr) ومن الجرمانية البدائية (*ferþuz) بمعنى ممر مائي أو معبر، ويحتفظ الأصل البدائي بصوت الاحتكاك الأسناني (þ) الذي يقترب من الجذر العربي (فرج / فرات).",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (fjǫrðr) and Proto-Germanic (*ferþuz, 'inlet/ford'), preserving the dental fricative (*þ) and aligning with Semitic triliteral structures (Furja / Furat)."
     },
     "by": {
       "proof_ar": "البرهنة الجغرافية: ارتبطت نشأة المستوطنات والقرى الإسكندنافية الأولى حيث السكن المدني والقرى باسم البئر الذي قامت عليه (مثل بير السبع)، لالتفاف المساكن حول مصادر المياه العذبة.",
-      "proof_en": "Geographical Proof: Early Scandinavian villages (-by) clustered around freshwater sources, mirroring traditional Semitic settlements named after the central water well (Bi'r / Bir)."
+      "proof_en": "Geographical Proof: Early Scandinavian villages (-by) clustered around freshwater sources, mirroring traditional Semitic settlements named after the central water well (Bi'r / Bir).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (býr) ومن الجرمانية البدائية (*būraz) المشتقة من (*būaną) بمعنى 'يسكن ويستوطن'، وهو ما يطابق الجذر العربي (بوأ: أقام بالمكان) قبل أن يتطور المعنى ليرتبط بـ (بير).",
+      "etymology_en": "Historical Etymology: From Old Norse (býr) and Proto-Germanic (*būraz, from *būaną 'to dwell/settle'), matching the Arabic root (Bawa'a: to settle) alongside the geographical evolution toward (Bir: water well)."
     },
     "camp": {
       "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على المعسكر أو الحي المحصن، وهو عين دلالة الجذر العربي (كفر) الذي يطلق تاريخياً على القرية أو الموضع المحصن.",
-      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified encampment evolving into a village, matching the Arabic root (Kafr) for a fortified settlement."
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified encampment evolving into a village, matching the Arabic root (Kafr) for a fortified settlement.",
+      "etymology_ar": "التأصيل التاريخي: تعود إلى الجذر الهندو-أوروبي البدائي (*kamp-) بمعنى المكان المحاط أو المسوّر (ومنها اللاتينية campus)، وهو ما يطابق دلالة الجذر العربي (كفر) أي القرية المحاطة والمحصنة.",
+      "etymology_en": "Historical Etymology: Traced to the Proto-Indo-European root (*kamp-, 'enclosed/curved ground', via Latin campus), mirroring the Semitic/Arabic root (Kafr) for an enclosed rural settlement."
     },
     "kamp": {
       "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان أو المعسكر، وهو عين دلالة الجذر العربي (كفر) الذي يطلق تاريخياً على القرية أو الموضع المحصن.",
-      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified settlement, matching the Arabic root (Kafr)."
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified settlement, matching the Arabic root (Kafr).",
+      "etymology_ar": "التأصيل التاريخي: مشتقة من الجذر البدائي (*kamp-) بمعنى الساحة المسوّرة أو المعسكر، وتتقارب في هيكلها الصامتي ودلالتها الاستيطانية مع الجذر العربي (كفر).",
+      "etymology_en": "Historical Etymology: Derived from the archaic root (*kamp-, 'enclosed field/camp'), converging in consonantal skeleton and settlement semantics with Arabic (Kafr)."
     },
     "vaara": {
       "proof_ar": "البرهنة الجغرافية: يطلق مصطلح (Vaara) على التلال والجبال المغطاة بالغابات الكثيفة في شرق وشمال فنلندا، وهو ما يطابق الجذر العربي (ورى) أي المكان المرتفع المستتر بسمك الغطاء النباتي.",
-      "proof_en": "Geographical Proof: (Vaara) refers to forested, rugged hills in northern/eastern Finland, matching the Arabic root (Wara) for elevated terrain concealed by dense vegetation."
+      "proof_en": "Geographical Proof: (Vaara) refers to forested, rugged hills in northern/eastern Finland, matching the Arabic root (Wara) for elevated terrain concealed by dense vegetation.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*vaara) وفي السامية البدائية إلى (*vārē) من الأورالية البدائية (*wäre) بمعنى الجبل المشجر، وهو ما يلتقي مع الجذرين العربيين (ورى: استتر) و(وعر: الجبل الصعب).",
+      "etymology_en": "Historical Etymology: From Proto-Finnic (*vaara), Proto-Samic (*vārē), and Proto-Uralic (*wäre, 'forested hill'), converging with Arabic (Wara: concealed highland) and (Wa'r: rugged mountain)."
     },
     "tunturi": {
       "proof_ar": "البرهنة الجغرافية: تصف كلمة (Tunturi) الجبال القطبية العالية الجرداء في إقليم لابلاند، وهو ما يوافق الجذر العربي (طور) الذي يصف الجبل العظيم المرتفع في السماء.",
-      "proof_en": "Geographical Proof: (Tunturi) describes towering, treeless arctic mountains in Lapland, corresponding to the Arabic root (Tur) for a prominent lofty mountain."
+      "proof_en": "Geographical Proof: (Tunturi) describes towering, treeless arctic mountains in Lapland, corresponding to the Arabic root (Tur) for a prominent lofty mountain.",
+      "etymology_ar": "التأصيل التاريخي: استُعيرت إلى الفنلندية من السامية البدائية (*tuontër) والأورالية البدائية (*tuntɜ) بمعنى الجبل الأجرد المرتفع، وهو ما يلتقي صوتياً ودلالياً مع الجذرين العربيين (طور) و(طود: الجبل العظيم).",
+      "etymology_en": "Historical Etymology: Borrowed into Finnish from Proto-Samic (*tuontër) and Proto-Uralic (*tuntɜ, 'treeless highland'), converging with Arabic (Tur) and (Tawd: massive towering mountain)."
     },
     "niemi": {
       "proof_ar": "البرهنة الجغرافية: يطلق مصطلح (Niemi) على الرأس الأرضي أو شبه الجزيرة التي تمتد داخل البحيرة أو البحر كأنه ينمو ويتقدم في الماء، وهو ما يطابق الجذر العربي (نمو) الدال على الامتداد والنتوء.",
-      "proof_en": "Geographical Proof: (Niemi) describes a headland protruding into a lake or sea as if growing outward, matching the Arabic root (Numuw) for outward protrusion."
+      "proof_en": "Geographical Proof: (Niemi) describes a headland protruding into a lake or sea as if growing outward, matching the Arabic root (Numuw) for outward protrusion.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*neemi) ومن الأورالية البدائية (*ńäme) بمعنى اللسان الأرضي البارز في الماء، وهو ما يطابق في صوامته ودلالته الجذر العربي (نمو: الامتداد والارتفاع).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Finnic (*neemi) and Proto-Uralic (*ńäme, 'promontory/cape'), matching the Arabic root (Numuw) in both consonantal skeleton and outward protrusion semantics."
     },
     "kallio": {
       "proof_ar": "البرهنة الجغرافية: تشير كلمة (Kallio) إلى الهضاب الصخرية الجرانيتية المرتفعة التي تُبنى فوقها التحصينات، وهو ما يطابق الجذر العربي (قلعة) أي الحصن الممتنع في قمة جبل أو صخرة.",
-      "proof_en": "Geographical Proof: (Kallio) refers to elevated granite bedrock hills ideal for defense, matching the Arabic root (Qal'a) for a rock-built citadel."
+      "proof_en": "Geographical Proof: (Kallio) refers to elevated granite bedrock hills ideal for defense, matching the Arabic root (Qal'a) for a rock-built citadel.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*kallivo) وترتبط بالجرمانية البدائية (*hallō: صخرة مسطحة مرتفعة) من الجذر الهندو-أوروبي (*kel-: يرتفع)، وهو ما يطابق الجذر العربي (قلعة).",
+      "etymology_en": "Historical Etymology: From Proto-Finnic (*kallivo) and Proto-Germanic (*hallō, 'elevated flat rock', PIE *kel- 'to rise'), closely matching the Arabic root (Qal'a: rock-built citadel)."
     },
     "korpi": {
       "proof_ar": "البرهنة الجغرافية: تصف كلمة (Korpi) الغابات البرية الكثيفة والمستنقعات غير المأهولة، وهو ما يطابق دلالة الجذر العربي (قفر) أي الأرض البرية الخالية الموحشة.",
-      "proof_en": "Geographical Proof: (Korpi) denotes dense, uninhabited wilderness forests, matching the Arabic root (Qafr) for untamed wilderness."
+      "proof_en": "Geographical Proof: (Korpi) denotes dense, uninhabited wilderness forests, matching the Arabic root (Qafr) for untamed wilderness.",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*korpi) ومن الأورالية البدائية (*korpe) بمعنى البرية الموحشة غير المأهولة، وتطابق الجذر العربي (قفر) عبر القلب المكاني للسوائل (القانون 5).",
+      "etymology_en": "Historical Etymology: Derived from Proto-Finnic (*korpi) and Proto-Uralic (*korpe, 'untamed wilderness'), matching the Arabic root (Qafr) via liquid metathesis (Law 5)."
     },
     "hraun": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Hraun) في أيسلندا إلى الحقول الصخرية السوداء المتصلبة من الحمم البركانية، وهو ما يطابق دلالة الجذر العربي (حرق) أو (حرة) أي الأرض البركانية ذات الحجارة السوداء المحترقة، مع اختزال صوت الحاء إلى (H).",
-      "proof_en": "Geographical Proof: (Hraun) in Iceland denotes solidified black volcanic lava fields, matching the Arabic root (Harq / Harrah) for scorched black basaltic terrain, with the pharyngeal /ħ/ shifting to /h/."
+      "proof_en": "Geographical Proof: (Hraun) in Iceland denotes solidified black volcanic lava fields, matching the Arabic root (Harq / Harrah) for scorched black basaltic terrain, with the pharyngeal /ħ/ shifting to /h/.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (hraun) ومن الجرمانية البدائية (*hrauną) بمعنى الأرض الصخرية الخشنة المتكسرة، وهو ما يلتقي صوتياً ودلالياً مع المصطلح الجغرافي العربي (حرّة / حرق).",
+      "etymology_en": "Historical Etymology: From Old Norse (hraun) and Proto-Germanic (*hrauną, 'rough stony ground'), converging phonetically and semantically with the Arabic geomorphological term (Harrah / Harq)."
     },
     "čohkka": {
       "proof_ar": "البرهنة الجغرافية: تصف كلمة (Čohkka) في لغة السامي القمم الجبلية المدببة والحادة، وهو ما يطابق الجذر العربي (شوك) الدال على الحدّة والنتوء، مع تضعيف الكاف (kk) لمطابقة تشديد البنية العربية.",
-      "proof_en": "Geographical Proof: (Čohkka) in Sámi describes sharp, pointed mountain peaks, corresponding to the Arabic root (Shawk) denoting sharpness and protrusion, with consonant gemination (kk)."
+      "proof_en": "Geographical Proof: (Čohkka) in Sámi describes sharp, pointed mountain peaks, corresponding to the Arabic root (Shawk) denoting sharpness and protrusion, with consonant gemination (kk).",
+      "etymology_ar": "التأصيل التاريخي: تعود في السامية البدائية إلى (*čokkē) بمعنى القمة المدببة أو الرأس الحاد، وتحتفظ في بنيتها الصامتية الثلاثية بتطابق دقيق مع الجذر العربي (شوك: النتوء الحاد).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Samic (*čokkē, 'pointed summit/peak'), preserving a precise consonantal and semantic parallel with the Arabic root (Shawk: sharp point)."
     },
     "jokull": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الأيسلندية (Jökull) إلى الكتل الجليدية الضخمة والأنهار المتجمدة الدائمة، وهو ما يطابق دلالة الجذر العربي (جمد / جلل) لما يغطي الأرض بغطاء صلب كثيف، مع إمالة الصوائت الوسطى (Ö, U) وتضعيف اللام (ll).",
-      "proof_en": "Geographical Proof: The Icelandic suffix (Jökull) denotes massive glaciers and permanent ice caps, corresponding to the Arabic root (Jalal / Jamad) for a dense solid covering, exhibiting vowel fronting (Ö, U) and lateral gemination (ll)."
+      "proof_en": "Geographical Proof: The Icelandic suffix (Jökull) denotes massive glaciers and permanent ice caps, corresponding to the Arabic root (Jalal / Jamad) for a dense solid covering, exhibiting vowel fronting (Ö, U) and lateral gemination (ll).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (jǫkull) ومن الجرمانية البدائية (*jekulaz) المشتقة من الجذر الهندو-أوروبي (*yeg-: جليد)، وهو ما يطابق الجذر العربي (جلد / جلل: الأرض المتجمدة الصلبة).",
+      "etymology_en": "Historical Etymology: From Old Norse (jǫkull) and Proto-Germanic (*jekulaz, from PIE *yeg- 'ice'), aligning closely with the Arabic root (Jalad / Jalal: hard frozen ground)."
     },
     "geysir": {
       "proof_ar": "البرهنة الجغرافية: يصف المصطلح الأيسلندي (Geysir) الينابيع الحارة التي تقذف الماء المغلي والبخار بقوة نحو الأعلى، وهو ما يطابق الجذر العربي (جيش / جأش) الدال على فوران الماء وغليانه واندفاعه من باطن الأرض.",
-      "proof_en": "Geographical Proof: The Icelandic term (Geysir) describes hot springs erupting boiling water and steam, matching the Arabic root (Jasha) denoting gushing and boiling water."
+      "proof_en": "Geographical Proof: The Icelandic term (Geysir) describes hot springs erupting boiling water and steam, matching the Arabic root (Jasha) denoting gushing and boiling water.",
+      "etymology_ar": "التأصيل التاريخي: مشتقة في النوردية القديمة من الفعل (geysa: يندفع ويفور) ومن الجرمانية البدائية (*gausijaną) من الجذر (*ǵʰew-: يصب ويفور)، وهو ما يطابق الجذر العربي (جيش / جأش: فوران الماء).",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (geysa, 'to gush') and Proto-Germanic (*gausijaną, PIE *ǵʰew- 'to pour/gush'), mirroring the Arabic root (Jaysh / Jasha: boiling/gushing water)."
     },
     "duottar": {
       "proof_ar": "البرهنة الجغرافية: تشير كلمة (Duottar) في لغة السامي إلى الهضاب الجرداء المرتفعة والممتدة في التندرا القطبية، وهو ما يطابق الجذر العربي (ظهر / طور) الدال على المرتفع البارز من الأرض، مع نزع التفخيم عن الطاء/الظاء إلى (D/T) وتضعيف التاء (tt).",
-      "proof_en": "Geographical Proof: (Duottar) in Sámi denotes elevated, treeless arctic tundra plateaus, matching the Arabic root (Dahr / Tur) for an elevated land mass, undergoing de-emphaticization (D/T) and stop gemination (tt)."
+      "proof_en": "Geographical Proof: (Duottar) in Sámi denotes elevated, treeless arctic tundra plateaus, matching the Arabic root (Dahr / Tur) for an elevated land mass, undergoing de-emphaticization (D/T) and stop gemination (tt).",
+      "etymology_ar": "التأصيل التاريخي: تعود في السامية البدائية إلى (*tuontër) ومن الأورالية البدائية (*tuntɜ) بمعنى الهضبة المرتفعة، وهو ما يطابق الجذر العربي (ظهر: ما ارتفع من الأرض) و(طور: الجبل).",
+      "etymology_en": "Historical Etymology: From Proto-Samic (*tuontër) and Proto-Uralic (*tuntɜ, 'elevated tundra plateau'), converging with Arabic (Dahr: elevated ground) and (Tur: mountain)."
     },
     "njárga": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة السامية (Njárga) اللسان الأرضي الضيق أو الرأس الممتد داخل البحر أو البحيرة، وهو ما يطابق دلالة الجذر العربي (نجد / نغر) لما ارتفع وبرز وتقدم في الماء، مع إمالة الألف الوسطى (Á).",
-      "proof_en": "Geographical Proof: The Sámi suffix (Njárga) describes a narrow peninsula or promontory jutting into water, matching the Arabic root (Najd) for protruding high land, with vowel fronting (Á)."
+      "proof_en": "Geographical Proof: The Sámi suffix (Njárga) describes a narrow peninsula or promontory jutting into water, matching the Arabic root (Najd) for protruding high land, with vowel fronting (Á).",
+      "etymology_ar": "التأصيل التاريخي: تعود في السامية البدائية إلى (*ńārkë) بمعنى الرأس الأرضي أو المرتفع الممتد، وتطابق في هيكلها الصامتي الجذر العربي (نجد: المكان المرتفع البارز).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Samic (*ńārkë, 'promontory/cape'), exhibiting strong consonantal and semantic correspondence with the Arabic root (Najd: elevated protruding land)."
     },
     "sund": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الإسكندنافية (Sund) كما في مدينتي Ålesund وÖstersund إلى المضيق المائي الضيق الذي يصل بين مسطحين مائيين أو يقرب بين ضفتين، وهو ما يطابق الجذر العربي (سند) الدال على الاتصال والتقارب المكاني.",
-      "proof_en": "Geographical Proof: The Scandinavian suffix (Sund), as in Ålesund and Östersund, denotes a narrow strait connecting bodies of water or bringing shores close together, matching the Arabic root (Sanad) for junction and proximity."
+      "proof_en": "Geographical Proof: The Scandinavian suffix (Sund), as in Ålesund and Östersund, denotes a narrow strait connecting bodies of water or bringing shores close together, matching the Arabic root (Sanad) for junction and proximity.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (sund) ومن الجرمانية البدائية (*sundą) بمعنى الممر المائي الضيق أو المعبر، وهو ما يطابق الجذر العربي (سند: الالتقاء والتقارب بين جانبين).",
+      "etymology_en": "Historical Etymology: From Old Norse (sund) and Proto-Germanic (*sundą, 'narrow waterway/strait'), aligning with the Arabic root (Sanad) denoting junction and proximity between shores."
     },
     "skog": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Skog) الغابات الكثيفة والأحراش الشجرية في السويد والنرويج، وهو ما يطابق دلالة الجذر العربي (سقو / شجر) للأرض المرتوية كثيرة الأشجار، مع اختزال القاف إلى (K/G).",
-      "proof_en": "Geographical Proof: The suffix (Skog) describes dense forests and woodlands in Sweden and Norway, matching the Arabic root (Saqw / Shajar) for well-watered wooded land, with velar/uvular shift to (K/G)."
+      "proof_en": "Geographical Proof: The suffix (Skog) describes dense forests and woodlands in Sweden and Norway, matching the Arabic root (Saqw / Shajar) for well-watered wooded land, with velar/uvular shift to (K/G).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (skógr) ومن الجرمانية البدائية (*skōgaz) بمعنى الغابة المظللة الكثيفة، وتتقارب صوتياً ودلالياً مع الجذرين العربيين (سقو: الأرض المرتوية) و(شجر).",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (skógr) and Proto-Germanic (*skōgaz, 'dense forest'), converging phonetically and semantically with Arabic (Saqw: well-watered land) and (Shajar)."
     },
     "elv": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Elv) في النرويج والسويد إلى الأنهار والمجاري المائية المتدفقة، وتظهر فيها ظاهرة التبادل الشفوي (V ↔ ب/و) مع اختزال الصوت الحلقي (ع) في الجذر العربي (عبر / يعبوب) الدال على النهر الجاري.",
-      "proof_en": "Geographical Proof: The suffix (Elv) in Norway and Sweden denotes flowing rivers, exhibiting labial shift (V ↔ B/W) and pharyngeal reduction (ع) from the Arabic root (Abr / Ya'bub) for a flowing river."
+      "proof_en": "Geographical Proof: The suffix (Elv) in Norway and Sweden denotes flowing rivers, exhibiting labial shift (V ↔ B/W) and pharyngeal reduction (ع) from the Arabic root (Abr / Ya'bub) for a flowing river.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (elfr) ومن الجرمانية البدائية (*albiz) المشتقة من الجذر (*albʰ-: النهر الجاري)، وهو ما يلتقي مع الجذر العربي (عبر / يعبوب: النهر كثير الماء).",
+      "etymology_en": "Historical Etymology: From Old Norse (elfr) and Proto-Germanic (*albiz, PIE *albʰ- 'flowing river'), aligning with the Arabic root (Abr / Ya'bub: abundant flowing river)."
     },
     "vann": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة النرويجية (Vann) البحيرات والتجمعات المائية العذبة، وهو ما يطابق الجذر العربي (بطن / ينبوع) للمنخفض المائي، وفق قانون التبادل الشفوي المغلق (V ↔ ب) وتضعيف النون (nn).",
-      "proof_en": "Geographical Proof: The Norwegian suffix (Vann) denotes freshwater lakes, matching the Arabic root (Batn / Yanbu') for a water basin, following closed labial interchange (V ↔ B) and nasal gemination (nn)."
+      "proof_en": "Geographical Proof: The Norwegian suffix (Vann) denotes freshwater lakes, matching the Arabic root (Batn / Yanbu') for a water basin, following closed labial interchange (V ↔ B) and nasal gemination (nn).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (vatn) ومن الجرمانية البدائية (*watōr) من الجذر (*wódr̥: الماء)، وتطابق الجذر العربي (بطن: منخفض يتجمع فيه الماء) عبر التبادل الشفوي ونزع الإطباق.",
+      "etymology_en": "Historical Etymology: From Old Norse (vatn) and Proto-Germanic (*watōr, PIE *wódr̥ 'water'), matching Arabic (Batn: lowland water basin) via labial interchange and de-emphaticization."
     },
     "strand": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Strand) في النرويج والسويد وأيسلندا إلى الشاطئ والخط الساحلي الممتد على حافة الماء، وهو ما يطابق دلالة الجذر العربي (شطر) أي الجانب والحدّ الفاصل، مع نزع التفخيم عن الطاء إلى (T) والقلب المكاني للأصوات السائلة.",
-      "proof_en": "Geographical Proof: The suffix (Strand) in Norway, Sweden, and Iceland denotes a beach or extended coastline, matching the Arabic root (Shatr) for edge and boundary, with de-emphaticization (T) and liquid metathesis."
+      "proof_en": "Geographical Proof: The suffix (Strand) in Norway, Sweden, and Iceland denotes a beach or extended coastline, matching the Arabic root (Shatr) for edge and boundary, with de-emphaticization (T) and liquid metathesis.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (strǫnd) ومن الجرمانية البدائية (*strandō) بمعنى الحافة أو الحدّ الساحلي، وهو ما يطابق دلالة الجذر العربي (شطر: الجانب والحدّ الفاصل).",
+      "etymology_en": "Historical Etymology: From Old Norse (strǫnd) and Proto-Germanic (*strandō, 'border/coastal edge'), aligning closely with the Arabic root (Shatr: side/boundary)."
     },
     "mark": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Mark) كما في أقاليم Telemark وFinnmark الأراضي الحدودية الواسعة والمراعي المشجرة، وهو ما يطابق تماماً الجذر العربي (مرج) الدال على الأرض الفسيحة ذات النبات والمرعى، مع تحول الجيم/القاف إلى (K).",
-      "proof_en": "Geographical Proof: The suffix (Mark), as in Telemark and Finnmark, describes vast borderlands and wooded pastures, directly matching the Arabic root (Marj) for an expansive meadow/pasture, with velar shift to (K)."
+      "proof_en": "Geographical Proof: The suffix (Mark), as in Telemark and Finnmark, describes vast borderlands and wooded pastures, directly matching the Arabic root (Marj) for an expansive meadow/pasture, with velar shift to (K).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (mǫrk) ومن الجرمانية البدائية (*markō) والهندو-أوروبية البدائية (*merǵ-) بمعنى الحدّ الفاصل أو الأرض المفتوحة، وهو ما يطابق الجذر الثلاثي العربي (مرج).",
+      "etymology_en": "Historical Etymology: From Old Norse (mǫrk), Proto-Germanic (*markō), and PIE (*merǵ-, 'boundary/open land'), preserving a direct triliteral consonantal match with Arabic (Marj: expansive pasture)."
     },
     "fell": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Fell / Fjall) في أيسلندا والدول الإسكندنافية إلى الجبال والقمم الصخرية المرتفعة مثل جبل Snæfell، وتطابق الجذر العربي (فلق / قلة) الدال على قمة الجبل، وفق قانون التبادل الشفوي (F) وتضعيف اللام (ll).",
-      "proof_en": "Geographical Proof: The suffix (Fell / Fjall) in Iceland and Scandinavia denotes mountains and rocky peaks such as Snæfell, matching the Arabic root (Falaq / Qulla) for mountain summit, exhibiting labial interchange (F) and gemination (ll)."
+      "proof_en": "Geographical Proof: The suffix (Fell / Fjall) in Iceland and Scandinavia denotes mountains and rocky peaks such as Snæfell, matching the Arabic root (Falaq / Qulla) for mountain summit, exhibiting labial interchange (F) and gemination (ll).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (fjall / fell) ومن الجرمانية البدائية (*fellą) من الجذر (*pel-: الصخرة أو الجبل)، وهو ما يلتقي مع الجذرين العربيين (قلة: أعلى الجبل) و(فلق).",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (fjall/fell) and Proto-Germanic (*fellą, PIE *pel- 'rock/mountain'), converging with Arabic (Qulla: mountain summit) and (Falaq)."
     },
     "luoto": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة الفنلندية (Luoto) الجزر الصخرية الصغيرة المنخفضة والبارزة فوق سطح البحر، وهو ما يطابق الجذر العربي (لطأ) الدال على الصخرة اللاصقة بالأرض أو قليلة الارتفاع، مع نزع الإطباق عن الطاء إلى (T).",
-      "proof_en": "Geographical Proof: The Finnish suffix (Luoto) describes small, low-lying rocky islets (skerries) protruding from the sea, matching the Arabic root (Lata) for a low ground-hugging rock, undergoing de-emphaticization (T)."
+      "proof_en": "Geographical Proof: The Finnish suffix (Luoto) describes small, low-lying rocky islets (skerries) protruding from the sea, matching the Arabic root (Lata) for a low ground-hugging rock, undergoing de-emphaticization (T).",
+      "etymology_ar": "التأصيل التاريخي: تعود في الفنلندية البدائية إلى (*looto) بمعنى الشعب الصخري المنخفض البارز في الماء، وتطابق في هيكلها الصامتي ودلالتها الجذر العربي (لطأ: الصخرة اللاصقة بالأرض).",
+      "etymology_en": "Historical Etymology: Traced to Proto-Finnic (*looto, 'low rocky shoal/skerry'), matching the Arabic root (Lata: low ground-hugging stone) in consonantal structure and meaning."
     },
     "stad": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Stad) في السويد والنرويج كما في Karlstad وFredrikstad إلى المكان المستقر والمأهول، وهو ما يطابق الجذر العربي (سطح / سدد) للموضع الممهد المستقر، مع ترقيق الطاء إلى (T).",
-      "proof_en": "Geographical Proof: The suffix (Stad) in Sweden and Norway, as in Karlstad and Fredrikstad, denotes a settled place or city, matching the Arabic root (Sath / Sadad) for leveled, stable ground, undergoing de-emphaticization (T)."
+      "proof_en": "Geographical Proof: The suffix (Stad) in Sweden and Norway, as in Karlstad and Fredrikstad, denotes a settled place or city, matching the Arabic root (Sath / Sadad) for leveled, stable ground, undergoing de-emphaticization (T).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (staðr) ومن الجرمانية البدائية (*stadiz) من الجذر (*stéh₂tis: موضع الاستقرار والوقوف)، وهو ما يطابق الجذر العربي (سطح / سدد: الموضع الممهد الثابت).",
+      "etymology_en": "Historical Etymology: From Old Norse (staðr) and Proto-Germanic (*stadiz, PIE *stéh₂tis 'standing/settled place'), aligning with Arabic (Sath / Sadad: leveled, stable ground)."
     },
     "torp": {
       "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Torp / Þorp) القرى الصغيرة والمزارع الريفية المعزولة، وتطابق الجذر العربي (ترب / درب) الدال على الأرض الزراعية والمسلك الريفي، مع التبادل الشفوي للباء إلى (P).",
-      "proof_en": "Geographical Proof: The suffix (Torp / Þorp) describes small villages and rural farmsteads, matching the Arabic root (Tarb / Darb) for soil and rural path, exhibiting labial shift (B ↔ P)."
+      "proof_en": "Geographical Proof: The suffix (Torp / Þorp) describes small villages and rural farmsteads, matching the Arabic root (Tarb / Darb) for soil and rural path, exhibiting labial shift (B ↔ P).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (þorp) ومن الجرمانية البدائية (*þurpą) بمعنى المزرعة الريفية أو التجمع القروي الصغير، وهو ما يطابق الجذر العربي (ترب: الأرض الزراعية).",
+      "etymology_en": "Historical Etymology: Derived from Old Norse (þorp) and Proto-Germanic (*þurpą, 'enclosed farmstead/hamlet'), matching the Arabic root (Turb / Tarb: arable soil/farmland)."
     },
     "holt": {
       "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Holt) في أيسلندا والنرويج إلى التلال الصخرية والأحراش المرتفعة، وهو ما يطابق الجذر العربي (خلد) الدال على الصخر الصلب والمكان المرتفع، مع اختزال الخاء الحلقية إلى (H) وترقيق الدال إلى (T).",
-      "proof_en": "Geographical Proof: The suffix (Holt) in Iceland and Norway denotes rocky hills and elevated woods, matching the Arabic root (Khald) for solid rock and high ground, with pharyngeal reduction (H) and stop shift (T)."
+      "proof_en": "Geographical Proof: The suffix (Holt) in Iceland and Norway denotes rocky hills and elevated woods, matching the Arabic root (Khald) for solid rock and high ground, with pharyngeal reduction (H) and stop shift (T).",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (holt) ومن الجرمانية البدائية (*hultą) بمعنى التل المشجر أو المرتفع الصخري، وهو ما يلتقي صوتياً ودلالياً مع الجذر العربي (خلد: الصخر الصلب المرتفع).",
+      "etymology_en": "Historical Etymology: From Old Norse (holt) and Proto-Germanic (*hultą, 'wooded hill/rocky copse'), converging phonetically and semantically with Arabic (Khald: solid rock)."
     },
     "malmö": {
       "proof_ar": "البرهنة الجغرافية: يتكون اسم مدينة (Malmö) السويدية من مقطع (Malm) بمعنى الرمل أو الحصى المتجمع، واللاحقة (Ö) بمعنى الجزيرة، ويطابق الجذر العربي (ملأ / رمل) الدال على الكثرة والتجمع الرملي الساحلي.",
-      "proof_en": "Geographical Proof: The Swedish city name (Malmö) combines (Malm) meaning sand/gravel pile and the island suffix (Ö), matching the Arabic root (Mala / Raml) for coastal sand accumulation and fullness."
+      "proof_en": "Geographical Proof: The Swedish city name (Malmö) combines (Malm) meaning sand/gravel pile and the island suffix (Ö), matching the Arabic root (Mala / Raml) for coastal sand accumulation and fullness.",
+      "etymology_ar": "التأصيل التاريخي: تعود في السويدية القديمة إلى (Malmhög) من الجرمانية البدائية (*malmaz: الرمل والحصى) مع (*awjō: جزيرة)، وتتقارب في دلالة التجمع والامتلاء الرملي مع الجذر العربي (ملأ / رمل).",
+      "etymology_en": "Historical Etymology: From Old Swedish (Malmhög), combining Proto-Germanic (*malmaz, 'sand/gravel') and (*awjō, 'island'), paralleling Arabic (Mala / Raml: sand accumulation)."
     },
     "tromsø": {
       "proof_ar": "البرهنة الجغرافية: تقع مدينة (Tromsø) النرويجية على جزيرة قطبية (حيث تشير Ø إلى الجزيرة)، ويرتبط جذرها بالتيارات المائية المحيطة والتضاريس البارزة في أقصى الشمال.",
-      "proof_en": "Geographical Proof: The Norwegian city (Tromsø) sits on an Arctic island (denoted by the suffix Ø), reflecting surrounding sea currents and prominent northern coastal terrain."
+      "proof_en": "Geographical Proof: The Norwegian city (Tromsø) sits on an Arctic island (denoted by the suffix Ø), reflecting surrounding sea currents and prominent northern coastal terrain.",
+      "etymology_ar": "التأصيل التاريخي: تعود في النوردية القديمة إلى (Trums) مضافاً إليها اللاحقة (ey) من الجرمانية البدائية (*awjō: جزيرة/ملاذ مائي)، والتي تطابق الجذر العربي (أوي: الملاذ والمكان المحاط بالماء).",
+      "etymology_en": "Historical Etymology: From Old Norse (Trums) plus (ey), derived from Proto-Germanic (*awjō, 'island/water haven'), which aligns closely with the Arabic root (Awi: sheltered haven)."
     }
   }
 }
