@@ -3,10 +3,10 @@
     {
       "id": 1,
       "name_ar": "قانون اختزال الأصوات الحلقية والطبقية",
-      "name_en": "Pharyngeal & Velar Reduction Law",
-      "rule": "(ق / خ / غ) <-> (K) | (ح / ع) <-> (H / Ø)",
+      "name_en": "Pharyngeal & Uvular Reduction Law",
+      "rule": "(ع / ح) <-> (H / Ø) | (ق / خ / غ) <-> (K)",
       "desc_ar": "تفتقر اللغات الشمالية لمخارج الحلق وأقصى اللسان، فتُسقط هذه الأصوات العربية على أقرب مخرج متاح وهو K أو H.",
-      "desc_en": "Nordic languages lack pharyngeal and deep velar articulations, mapping these Arabic sounds to K, H, or vowel elongation."
+      "desc_en": "Nordic languages lack pharyngeal and uvular articulation points, mapping these Arabic consonants to the nearest available velar/glottal stops (K or H)."
     },
     {
       "id": 2,
@@ -14,7 +14,7 @@
       "name_en": "Closed Labial Interchange Law",
       "rule": "(ب / ف / م / و) <-> (P / V / M / F)",
       "desc_ar": "تتبادل الأصوات الشفوية مواقعها بانتظام لعدم وجود الباء المجهورة في الفنلندية الأصيلة ووجود صوت V الذي يجمع بين الفاء والواو.",
-      "desc_en": "Labial consonants systematically interchange due to the absence of voiced /b/ in native Finnish and the dual nature of /v/."
+      "desc_en": "Labial consonants systematically interchange due to the absence of voiced /b/ in native Finnish and the presence of /v/ bridging /f/ and /w/."
     },
     {
       "id": 3,
@@ -22,7 +22,7 @@
       "name_en": "De-emphaticization Law",
       "rule": "(ص / ط / ض / ظ) <-> (S / T / D)",
       "desc_ar": "يتحول كل صوت عربي مفخم أو مطبق إلى نظيره المرقق مع الحفاظ على مخرج اللسان خلف الأسنان.",
-      "desc_en": "Arabic emphatic consonants shift to their plain dental-alveolar counterparts (S, T, D) while preserving tongue placement."
+      "desc_en": "Arabic emphatic consonants shift to their plain dental-alveolar counterparts (S, T, D) while preserving articulation place."
     },
     {
       "id": 4,
@@ -30,7 +30,7 @@
       "name_en": "Sensory Onomatopoeia Law",
       "rule": "تلاقي الجذور في محاكاة الطبيعة والحواس",
       "desc_ar": "عند وصف صوت طبيعي أو فعل جسدي (مثل هدير الماء)، يستخدم الإنسان في اللغتين نفس الحركات العضلية للفم والحنجرة.",
-      "desc_en": "Roots describing natural sounds (like rushing water) converge through shared vocal tract mimicry across both languages."
+      "desc_en": "Roots describing natural sounds (like rushing water) converge through shared vocal tract mimicry across both language families."
     },
     {
       "id": 5,
@@ -44,7 +44,7 @@
       "id": 6,
       "name_ar": "قانون التناغم الصوتي وتليين الوسط",
       "name_en": "Vowel Harmony & Fronting Law",
-      "rule": "الجذور الممالة (Ä, Ö, Y) | الجذور المفخمة (A, O, U)",
+      "rule": "(Ä, Ö, Y) الجذور الممالة | (A, O, U) الجذور المفخمة",
       "desc_ar": "تستقطب الجذور الأمامية الممالة صوائت أمامية، بينما تستقطب الجذور المفخمة صوائت خلفية.",
       "desc_en": "Fronted roots attract front vowels (Ä, Ö, Y), whereas back roots attract back vowels (A, O, U)."
     },
@@ -53,7 +53,7 @@
       "name_ar": "قانون التضعيف الصامتي وتدرج الصوامت",
       "name_en": "Consonant Gemination & Gradation Law",
       "rule": "تشديد الصامت <-> (pp / tt / kk)",
-      "desc_ar": "تضعف البنية المقطعية الصوامت الانفجارية لتثبيت المقطع القصير ومطابقة التشديد العربي.",
+      "desc_ar": "تُضاعف البنية المقطعية الصوامت الانفجارية لتثبيت المقطع القصير ومطابقة التشديد العربي.",
       "desc_en": "Syllabic structure geminates plosives (pp, tt, kk) to anchor short syllables, mirroring Arabic Shadda."
     }
   ],
@@ -82,73 +82,80 @@
     "fjord": { "meaning_ar": "مضيق بحري جليدي", "meaning_en": "Fjord", "region_ar": "النرويج", "region_en": "Norway" },
     "holm": { "meaning_ar": "جزيرة صغيرة", "meaning_en": "Islet / Small island", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
     "fors": { "meaning_ar": "شلال / تيار", "meaning_en": "Rapids / Waterfall", "region_ar": "السويد", "region_en": "Sweden" },
-    "foss": { "meaning_ar": "شلال مائي", "meaning_en": "Waterfall", "region_ar": "النرويج / أيسلندا", "region_en": "Norway / Iceland" },
+    "foss": { "meaning_ar": "شلال", "meaning_en": "Waterfall", "region_ar": "النرويج / أيسلندا", "region_en": "Norway / Iceland" },
     "berg": { "meaning_ar": "جبل / صخرة", "meaning_en": "Mountain / Rock", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
-    "borg": { "meaning_ar": "قلعة / حصن", "meaning_en": "Fortress / Castle", "region_ar": "السويد / أيسلندا", "region_en": "Sweden / Iceland" },
+    "borg": { "meaning_ar": "حصن / قلعة", "meaning_en": "Fortress / Castle", "region_ar": "السويد / أيسلندا", "region_en": "Sweden / Iceland" },
     "heim": { "meaning_ar": "موطن / مأوى", "meaning_en": "Home / Settlement", "region_ar": "النرويج / السويد", "region_en": "Norway / Sweden" },
     "vik": { "meaning_ar": "خليج", "meaning_en": "Bay / Inlet", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
     "vík": { "meaning_ar": "خليج", "meaning_en": "Bay / Cove", "region_ar": "أيسلندا", "region_en": "Iceland" },
     "näs": { "meaning_ar": "رأس أرضي", "meaning_en": "Headland / Cape", "region_ar": "السويد", "region_en": "Sweden" },
     "nes": { "meaning_ar": "رأس أرضي", "meaning_en": "Peninsula / Ness", "region_ar": "النرويج / أيسلندا", "region_en": "Norway / Iceland" },
     "dal": { "meaning_ar": "وادٍ", "meaning_en": "Valley", "region_ar": "النرويج / السويد", "region_en": "Norway / Sweden" },
-    "by": { "meaning_ar": "قرية / بلدة (بئر)", "meaning_en": "Village / Town (Well)", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
-    "camp": { "meaning_ar": "معسكر / قرية محصنة (كفر)", "meaning_en": "Camp / Settlement (Kafr)", "region_ar": "الشمال / عامة", "region_en": "Nordic / General" },
+    "by": { "meaning_ar": "قرية / بلدة (بير)", "meaning_en": "Village / Town (Well)", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
+    "camp": { "meaning_ar": "معسكر / قرية محصنة (كفر)", "meaning_en": "Camp / Settlement (Kafr)", "region_ar": "شمال / عامة", "region_en": "North / General" },
     "kamp": { "meaning_ar": "ميدان / معسكر (كفر)", "meaning_en": "Field / Camp (Kafr)", "region_ar": "فنلندا / السويد", "region_en": "Finland / Sweden" },
-    "duottar": { "meaning_ar": "جبل أجرد / تندرا", "meaning_en": "Arctic tundra mountain", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
+    "duottar": { "meaning_ar": "هضبة تندرا / جبل أجرد", "meaning_en": "Arctic tundra mountain", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
     "njárga": { "meaning_ar": "رأس أرضي", "meaning_en": "Promontory / Cape", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
     "jávri": { "meaning_ar": "بحيرة", "meaning_en": "Lake", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
-    "johka": { "meaning_ar": "نهر", "meaning_en": "River", "region_ar": "بلاد السامي", "region_en": "Sápmi" }
+    "johka": { "meaning_ar": "نهر", "meaning_en": "River", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
+    "čohkka": { "meaning_ar": "قمة جبلية حادة", "meaning_en": "Sharp mountain peak", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
+    "gáisi": { "meaning_ar": "جبل شاهق مغطى بالثلوج", "meaning_en": "High snow-covered mountain", "region_ar": "بلاد السامي", "region_en": "Sápmi" },
+    "eyja": { "meaning_ar": "جزيرة", "meaning_en": "Island", "region_ar": "أيسلندا", "region_en": "Iceland" },
+    "vatn": { "meaning_ar": "بحيرة / تجمع مائي", "meaning_en": "Lake / Water body", "region_ar": "أيسلندا", "region_en": "Iceland" },
+    "hraun": { "meaning_ar": "حقل حمم بركانية", "meaning_en": "Lava field", "region_ar": "أيسلندا", "region_en": "Iceland" },
+    "vann": { "meaning_ar": "بحيرة / مياه عذبة", "meaning_en": "Lake / Freshwater", "region_ar": "النرويج", "region_en": "Norway" },
+    "elv": { "meaning_ar": "نهر / مجرى مائي", "meaning_en": "River / Stream", "region_ar": "النرويج / السويد", "region_en": "Norway / Sweden" },
+    "sund": { "meaning_ar": "مضيق مائي / قناة", "meaning_en": "Strait / Sound", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
+    "skog": { "meaning_ar": "غابة كثيفة", "meaning_en": "Forest / Woods", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
+    "strand": { "meaning_ar": "شاطئ / ساحل ممتد", "meaning_en": "Beach / Extended coast", "region_ar": "النرويج / السويد / أيسلندا", "region_en": "Norway / Sweden / Iceland" },
+    "mark": { "meaning_ar": "أرض حدودية / مرعى وغابة", "meaning_en": "Borderland / Forest & pasture", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
+    "fell": { "meaning_ar": "جبل / مرتفع صخري", "meaning_en": "Mountain / Rocky peak", "region_ar": "أيسلندا / النرويج / السويد", "region_en": "Iceland / Norway / Sweden" },
+    "luoto": { "meaning_ar": "جزيرة صخرية صغيرة / شعب بارز", "meaning_en": "Skerry / Small rocky islet", "region_ar": "فنلندا", "region_en": "Finland" },
+    "stad": { "meaning_ar": "مكان مستقر / مدينة", "meaning_en": "Stead / City / Settlement", "region_ar": "السويد / النرويج", "region_en": "Sweden / Norway" },
+    "torp": { "meaning_ar": "قرية صغيرة / مزرعة ريفية", "meaning_en": "Small village / Croft", "region_ar": "السويد / النرويج / أيسلندا", "region_en": "Sweden / Norway / Iceland" },
+    "holt": { "meaning_ar": "تل صخري / غابة مرتفعة", "meaning_en": "Wooded hill / Rocky copse", "region_ar": "أيسلندا / النرويج", "region_en": "Iceland / Norway" }
   },
   "arabic_roots": [
     { "root": "جرف", "translit": "Jurf", "meaning_ar": "بحيرة أو حافة مائية منحدرة", "meaning_en": "Water basin / Eroded bank" },
     { "root": "جوخ", "translit": "Jawkh", "meaning_ar": "مجرى الماء في الوادي", "meaning_en": "Riverbed / Water channel" },
     { "root": "فرات", "translit": "Furat", "meaning_ar": "تيار مائي أو نهر عذب", "meaning_en": "Fresh flowing river current" },
-    { "root": "فيض", "translit": "Fayd", "meaning_ar": "ماء متدفق أو شلال", "meaning_en": "Overflowing water / Waterfall" },
+    { "root": "فيض", "translit": "Fayd", "meaning_ar": "ماء مندفع أو شلال", "meaning_en": "Overflowing water / Waterfall" },
     { "root": "نبع", "translit": "Nab'", "meaning_ar": "بركة صغيرة أو مصدر ماء", "meaning_en": "Spring / Small pond" },
     { "root": "نهر", "translit": "Nahr", "meaning_ar": "مجرى مائي", "meaning_en": "Stream / River" },
     { "root": "بئر", "translit": "Bi'r", "meaning_ar": "جدول مائي أو حفرة ماء", "meaning_en": "Water pit / Brook" },
-    { "root": "بير", "translit": "Bir", "meaning_ar": "بئر ماء تنشأ حوله القرى والبلدات (By)", "meaning_en": "Water well / Village settlement (By)" },
-    { "root": "لجة", "translit": "Lujja", "meaning_ar": "خليج عميق أو معظم الماء", "meaning_en": "Deep gulf / Open water" },
-    { "root": "فرجة", "translit": "Furja", "meaning_ar": "مضيق بحري أو خليج", "meaning_en": "Cleft / Sea inlet (Fjord)" },
-    { "root": "ثلمة", "translit": "Thulma", "meaning_ar": "مضيق مائي أو فجوة", "meaning_en": "Narrow strait / Gap" },
-    { "root": "صبخة", "translit": "Sabkha", "meaning_ar": "أرض مبللة مالحة ومستنقع", "meaning_en": "Marsh / Boggy wetland" },
-    { "root": "ندى", "translit": "Nada", "meaning_ar": "رطوبة الأرض والنبع", "meaning_en": "Moisture / Spring" },
-    { "root": "برج", "translit": "Burj", "meaning_ar": "جبل صخري أو حصن", "meaning_en": "Rocky mountain / Fortress" },
-    { "root": "وعر", "translit": "Wa'r", "meaning_ar": "تل مشجر أو جبل صعب", "meaning_en": "Rugged forested hill" },
-    { "root": "طود", "translit": "Tawd", "meaning_ar": "جبل عظيم أجرد", "meaning_en": "Towering barren mountain" },
-    { "root": "قلعة", "translit": "Qal'a", "meaning_ar": "صخرة مرتفعة أو حصن", "meaning_en": "Crag / Citadel" },
-    { "root": "مكة", "translit": "Makka", "meaning_ar": "تل أو مكان مرتفع", "meaning_en": "Elevated hill / Mound" },
-    { "root": "قبة", "translit": "Qubba", "meaning_ar": "رابية مستديرة", "meaning_en": "Rounded hillock / Dome" },
-    { "root": "ربوة", "translit": "Rabwa", "meaning_ar": "هضبة أو تل مشجر", "meaning_en": "Upland / Wooded ridge" },
-    { "root": "حرج", "translit": "Haraj", "meaning_ar": "سلسلة تلال أو غابة", "meaning_en": "Ridge / Dense thicket" },
-    { "root": "نجد", "translit": "Najd", "meaning_ar": "أرض مرتفعة صلبة", "meaning_en": "Highland / Promontory" },
-    { "root": "قارة", "translit": "Qara", "meaning_ar": "صخرة منفردة في البحر أو البر", "meaning_en": "Isolated rock / Reef" },
-    { "root": "حجر", "translit": "Hajar", "meaning_ar": "صخرة صلبة", "meaning_en": "Stone / Rock" },
-    { "root": "حصى", "translit": "Hasa", "meaning_ar": "رمل وحجارة صغيرة", "meaning_en": "Sand / Gravel" },
-    { "root": "غور", "translit": "Ghawr", "meaning_ar": "وادٍ منخفض أو أخدود", "meaning_en": "Gorge / Ravine" },
-    { "root": "هوة", "translit": "Huwwa", "meaning_ar": "حفرة عميقة أو وادٍ", "meaning_en": "Abyss / Pit" },
-    { "root": "قاع", "translit": "Qa'", "meaning_ar": "أرض مستوية صلبة", "meaning_en": "Flat dry plain / Heath" },
-    { "root": "غار", "translit": "Ghar", "meaning_ar": "كهف صغير في الصخر", "meaning_en": "Cavern / Rocky reef" },
-    { "root": "ردم", "translit": "Radm", "meaning_ar": "منحدر ترابي أو حاجز", "meaning_en": "Embankment / Steep bank" },
-    { "root": "سهل", "translit": "Sahl", "meaning_ar": "أرض منبسطة", "meaning_en": "Plain / Woodland" },
-    { "root": "جزيرة", "translit": "Jazira", "meaning_ar": "أرض محاطة بالماء", "meaning_en": "Island" },
-    { "root": "نما", "translit": "Nama", "meaning_ar": "رأس أرضي أو نتوء في الماء", "meaning_en": "Protruding cape / Peninsula" },
-    { "root": "حرم", "translit": "Haram", "meaning_ar": "جزيرة صغيرة أو موضع محمي", "meaning_en": "Protected islet" },
-    { "root": "أرض", "translit": "Ard", "meaning_ar": "اليابسة أو الإقليم", "meaning_en": "Land / Territory" },
-    { "root": "فناء", "translit": "Fina'", "meaning_ar": "حقل واسع أو ساحة", "meaning_en": "Open field / Meadow" },
-    { "root": "بر", "translit": "Barr", "meaning_ar": "اليابسة الواسعة", "meaning_en": "Mainland / Rear" },
-    { "root": "طرف", "translit": "Taraf", "meaning_ar": "حافة الشيء وشاطئه", "meaning_en": "Shore / Edge" },
-    { "root": "قرن", "translit": "Qarn", "meaning_ar": "رأس بري بارز أو قمة", "meaning_en": "Horn / Peak" },
-    { "root": "نقطة", "translit": "Nuqta", "meaning_ar": "رأس بري مدبب", "meaning_en": "Pointed cape" },
-    { "root": "قفر", "translit": "Qafr", "meaning_ar": "غابة كثيفة موحشة", "meaning_en": "Wilderness / Dense forest" },
-    { "root": "مشجر", "translit": "Mashjar", "meaning_ar": "أرض كثيرة الأشجار", "meaning_en": "Woodland / Forest" },
-    { "root": "حمى", "translit": "Hima", "meaning_ar": "موطن أو إقليم محمي", "meaning_en": "Homeland / Sanctuary" },
-    { "root": "قرية", "translit": "Qarya", "meaning_ar": "تجمع سكني أو بلدة", "meaning_en": "Village / Settlement" },
-    { "root": "كفر", "translit": "Kafr", "meaning_ar": "قرية أو معسكر وموضع محصن (Camp/Kamp)", "meaning_en": "Village / Fortified settlement (Camp)" },
-    { "root": "طرق", "translit": "Turuq", "meaning_ar": "سوق تجاري وممر قوافل", "meaning_en": "Trade routes / Market" },
-    { "root": "جليد", "translit": "Jalid", "meaning_ar": "ماء متجمد أو نهر جليدي", "meaning_en": "Ice / Glacier" },
-    { "root": "ريح", "translit": "Rih", "meaning_ar": "هواء متحرك أو بخار", "meaning_en": "Wind / Steam" },
-    { "root": "جاش", "translit": "Jasha", "meaning_ar": "فوران الماء واندفاعه", "meaning_en": "Gushing / Erupting water" },
+    { "root": "بير", "translit": "Bir", "meaning_ar": "بئر ماء تلتف حوله القرية (By)", "meaning_en": "Water well / Village settlement" },
+    { "root": "جبل", "translit": "Jabal", "meaning_ar": "كتلة صخرية مرتفعة", "meaning_en": "Mountain" },
+    { "root": "طور", "translit": "Tur", "meaning_ar": "جبل منفرد", "meaning_en": "Solitary mountain" },
+    { "root": "رأس", "translit": "Ra's", "meaning_ar": "مقدمة اليابسة في البحر", "meaning_en": "Headland / Cape" },
+    { "root": "أنف", "translit": "Anf", "meaning_ar": "لسان أرضي بارز", "meaning_en": "Promontory / Nose of land" },
+    { "root": "جزيرة", "translit": "Jazira", "meaning_ar": "أرض يحيط بها الماء", "meaning_en": "Island" },
+    { "root": "شرى", "translit": "Shara", "meaning_ar": "الناحية والجانب المحاط بالماء", "meaning_en": "Shore / Isolated landmass" },
+    { "root": "برج", "translit": "Burj", "meaning_ar": "حصن مرتفع أو جبل", "meaning_en": "Tower / Fortress / Peak" },
+    { "root": "كفر", "translit": "Kafr", "meaning_ar": "القرية والموضع المحصن", "meaning_en": "Village / Fortified settlement" },
+    { "root": "قفر", "translit": "Qafr", "meaning_ar": "الأرض البرية الخالية", "meaning_en": "Wilderness / Uninhabited land" },
+    { "root": "نمو", "translit": "Numuw", "meaning_ar": "الامتداد والبروز", "meaning_en": "Outward protrusion / Growth" },
+    { "root": "قلعة", "translit": "Qal'a", "meaning_ar": "حصن مشيد على صخر", "meaning_en": "Citadel / Rock fortress" },
+    { "root": "ورى", "translit": "Wara", "meaning_ar": "المكان المرتفع المستتر بالشجر", "meaning_en": "Forested highland" },
+    { "root": "وعر", "translit": "Wa'r", "meaning_ar": "جبل صخري صعب المسلك", "meaning_en": "Rugged rocky mountain" },
+    { "root": "سلم", "translit": "Salm", "meaning_ar": "الممر الضيق بين جانبين", "meaning_en": "Narrow passage / Strait" },
+    { "root": "لجأ", "translit": "Laja'", "meaning_ar": "خليج أو مأوى ساحلي", "meaning_en": "Sheltered bay / Cove" },
+    { "root": "فرج", "translit": "Farj", "meaning_ar": "شق عميق بين جبلين", "meaning_en": "Deep cleft / Fjord" },
+    { "root": "حلم", "translit": "Hulm", "meaning_ar": "التل الصغير أو المرتفع", "meaning_en": "Small hill / Islet" },
+    { "root": "حجر", "translit": "Hajar", "meaning_ar": "صخرة أو سلسة حجرية", "meaning_en": "Stone / Gravel ridge" },
+    { "root": "سبخ", "translit": "Sabakh", "meaning_ar": "أرض رطبة مالحة أو مستنقع", "meaning_en": "Marsh / Swamp" },
+    { "root": "قاع", "translit": "Qa'", "meaning_ar": "أرض منبسطة جافة", "meaning_en": "Flat dry plain" },
+    { "root": "دور", "translit": "Dawr", "meaning_ar": "منخفض مستدير أو وادٍ", "meaning_en": "Circular valley / Basin" },
+    { "root": "حمى", "translit": "Hima", "meaning_ar": "موطن محمي ومستقر", "meaning_en": "Protected homeland" },
+    { "root": "جلد", "translit": "Jalad", "meaning_ar": "أرض صلبة متجمدة", "meaning_en": "Frozen hard ground / Ice" },
+    { "root": "كوم", "translit": "Kawm", "meaning_ar": "تل صغير متجمع", "meaning_en": "Mound / Hillock" },
+    { "root": "مكأ", "translit": "Maka'", "meaning_ar": "مرتفع أو جحر في التل", "meaning_en": "Hill / Hollow" },
+    { "root": "خور", "translit": "Khawr", "meaning_ar": "مصب النهر أو لسان بحري", "meaning_en": "Estuary / Inlet" },
+    { "root": "مرج", "translit": "Marj", "meaning_ar": "أرض واسعة ذات نبات وماء", "meaning_en": "Meadow / Pasture" },
+    { "root": "فلاة", "translit": "Falah", "meaning_ar": "أرض واسعة مقفرة", "meaning_en": "Open wilderness" },
+    { "root": "بيداء", "translit": "Bayda'", "meaning_ar": "أرض مستوية واسعة", "meaning_en": "Vast plain" },
+    { "root": "غابة", "translit": "Ghaba", "meaning_ar": "أرض ذات شجر كثيف", "meaning_en": "Dense forest" },
+    { "root": "أيك", "translit": "Ayk", "meaning_ar": "شجر كثير ملتف", "meaning_en": "Thicket / Grove" },
+       { "root": "جأش", "translit": "Jasha", "meaning_ar": "فوران الماء واندفاعه", "meaning_en": "Gushing / Erupting water" },
     { "root": "بحر", "translit": "Bahr", "meaning_ar": "مسطح مائي واسع", "meaning_en": "Sea / Vast water body" },
     { "root": "غدير", "translit": "Ghadir", "meaning_ar": "مستنقع ماء عذب", "meaning_en": "Freshwater pond / Pool" },
     { "root": "سيل", "translit": "Sayl", "meaning_ar": "مجرى الماء المندفع", "meaning_en": "Torrent / Rushing stream" },
@@ -163,20 +170,18 @@
     { "root": "حوض", "translit": "Hawd", "meaning_ar": "مجمع الماء", "meaning_en": "Water basin" },
     { "root": "رشح", "translit": "Rashh", "meaning_ar": "تسرب الماء من الصخر", "meaning_en": "Seepage / Trickle" },
     { "root": "قمة", "translit": "Qimma", "meaning_ar": "أعلى الجبل", "meaning_en": "Summit / Peak" },
-    { "root": "هضبة", "translit": "Hadaba", "meaning_ar": "جبل منبسط السطح", "meaning_en": "Plateau / Upland" },
+    { "root": "هضبة", "translit": "Hadaba", "meaning_ar": "تل منبسط السطح", "meaning_en": "Plateau / Upland" },
     { "root": "تل", "translit": "Tall", "meaning_ar": "مرتفع من التراب أو الصخر", "meaning_en": "Hill / Mound" },
     { "root": "سفح", "translit": "Safh", "meaning_ar": "أسفل الجبل", "meaning_en": "Foothill / Slope" },
     { "root": "ذروة", "translit": "Dhirwa", "meaning_ar": "أعلى الشيء وقمته", "meaning_en": "Apex / Crest" },
-    { "root": "كثيب", "translit": "Kathib", "meaning_ar": "تل من الرمل المجتمع", "meaning_en": "Sand dune / Ridge" },
+    { "root": "كثيب", "translit": "Kathib", "meaning_ar": "تل رملي", "meaning_en": "Sand dune / Ridge" },
     { "root": "أكمة", "translit": "Akama", "meaning_ar": "تل صغير من الحجارة", "meaning_en": "Rocky hillock" },
-    { "root": "جبل", "translit": "Jabal", "meaning_ar": "كتلة صخرية عظيمة", "meaning_en": "Mountain" },
     { "root": "شعف", "translit": "Sha'af", "meaning_ar": "رأس الجبل", "meaning_en": "Mountain top" },
     { "root": "نقب", "translit": "Naqb", "meaning_ar": "طريق ضيق في الجبل", "meaning_en": "Mountain pass" },
-    { "root": "عقبة", "translit": "Aqaba", "meaning_ar": "طريق وعر في المرتفع", "meaning_en": "Steep mountain road" },
-    { "root": "طور", "translit": "Tur", "meaning_ar": "جبل منفرد", "meaning_en": "Solitary mountain" },
+    { "root": "عقبة", "translit": "Aqaba", "meaning_ar": "طريق وعر في الجبل", "meaning_en": "Steep mountain road" },
     { "root": "شامخ", "translit": "Shamikh", "meaning_ar": "جبل عالٍ مرتفع", "meaning_en": "Lofty mountain" },
     { "root": "صمد", "translit": "Samad", "meaning_ar": "مكان مرتفع غليظ", "meaning_en": "Elevated solid ground" },
-    { "root": "نطاة", "translit": "Natah", "meaning_ar": "مرتفع مشرف", "meaning_en": "Overlooking height" },
+    { "root": "نشز", "translit": "Nashaz", "meaning_ar": "مرتفع مشرف", "meaning_en": "Overlooking height" },
     { "root": "رمل", "translit": "Raml", "meaning_ar": "فتات الصخور الناعم", "meaning_en": "Sand" },
     { "root": "صخر", "translit": "Sakhr", "meaning_ar": "حجر صلب عظيم", "meaning_en": "Bedrock / Boulder" },
     { "root": "وادي", "translit": "Wadi", "meaning_ar": "منفرج بين جبلين", "meaning_en": "Valley" },
@@ -191,16 +196,20 @@
     { "root": "خندق", "translit": "Khandaq", "meaning_ar": "حفرة طويلة عميقة", "meaning_en": "Trench / Ditch" },
     { "root": "برزخ", "translit": "Barzakh", "meaning_ar": "حاجز أرضي بين بحرين", "meaning_en": "Isthmus" },
     { "root": "مضيق", "translit": "Madiq", "meaning_ar": "ممر ضيق بين أرضين", "meaning_en": "Strait / Narrow passage" },
-    { "root": "خور", "translit": "Khawr", "meaning_ar": "مصب النهر أو لسان بحري", "meaning_en": "Estuary / Inlet" },
-    { "root": "مرج", "translit": "Marj", "meaning_ar": "أرض واسعة ذات نبات وماء", "meaning_en": "Meadow / Pasture" },
-    { "root": "فلاة", "translit": "Falah", "meaning_ar": "أرض واسعة مقفرة", "meaning_en": "Open wilderness" },
-    { "root": "بيداء", "translit": "Bayda'", "meaning_ar": "أرض مستوية واسعة", "meaning_en": "Vast plain" },
-    { "root": "غابة", "translit": "Ghaba", "meaning_ar": "أرض ذات شجر كثيف", "meaning_en": "Dense forest" },
-    { "root": "أيك", "translit": "Ayk", "meaning_ar": "شجر كثير ملتف", "meaning_en": "Thicket / Grove" },
-    { "root": "روض", "translit": "Rawd", "meaning_ar": "أرض ذات خضرة وماء", "meaning_en": "Lush green land" },
     { "root": "حصن", "translit": "Hisn", "meaning_ar": "موضع منيع محمي", "meaning_en": "Stronghold / Citadel" },
-    { "root": "دار", "translit": "Dar", "meaning_ar": "مسكن وموطن", "meaning_en": "Dwelling / Homeland" }
-
+    { "root": "دار", "translit": "Dar", "meaning_ar": "مسكن وموطن", "meaning_en": "Dwelling / Homeland" },
+    { "root": "شوك", "translit": "Shawk", "meaning_ar": "النتوء الحاد أو رأس الجبل المدبب", "meaning_en": "Sharp point / Spiky peak" },
+    { "root": "حرق", "translit": "Harq", "meaning_ar": "أرض محترقة سوداء ذات حجارة بركانية", "meaning_en": "Scorched black volcanic ground" },
+    { "root": "أوي", "translit": "Awi", "meaning_ar": "الملاذ والمكان المحاط بالماء", "meaning_en": "Shelter / Surrounded haven" },
+    { "root": "سند", "translit": "Sanad", "meaning_ar": "الالتقاء والاتصال بين ضفتين", "meaning_en": "Junction / Narrow passage" },
+    { "root": "سقو", "translit": "Saqw", "meaning_ar": "أرض كثيرة الشجر والري", "meaning_en": "Lush wooded terrain" },
+    { "root": "عبر", "translit": "Abr", "meaning_ar": "مجرى الماء الذي يُعبر", "meaning_en": "Flowing river / Crossing" },
+    { "root": "شطر", "translit": "Shatr", "meaning_ar": "الجانب والحد الفاصل بين البر والبحر", "meaning_en": "Edge / Coastal boundary" },
+    { "root": "قلة", "translit": "Qulla", "meaning_ar": "أعلى الجبل وقمته الصخرية", "meaning_en": "Mountain summit / Rocky peak" },
+    { "root": "لطأ", "translit": "Lata", "meaning_ar": "الصخرة اللاصقة بالأرض أو البارزة", "meaning_en": "Low flat rock / Ground-hugging stone" },
+    { "root": "سطح", "translit": "Sath", "meaning_ar": "الموضع الممهد والمستقر للإقامة", "meaning_en": "Leveled ground / Settled place" },
+    { "root": "خلد", "translit": "Khald", "meaning_ar": "الصخر الصلب والمكان المرتفع الثابت", "meaning_en": "Solid rock / Enduring high ground" },
+    { "root": "ملأ", "translit": "Mala", "meaning_ar": "الاجتماع والكثرة والامتلاء", "meaning_en": "Gathering / Fullness / Abundance" }
   ],
   "toponym_directory": [
     { "name": "Järvi", "region": "Finland", "type_ar": "لاحقة بحيرة", "type_en": "Lake suffix" },
@@ -223,68 +232,163 @@
     { "name": "Kemijärvi", "region": "Finland", "type_ar": "مدينة وبحيرة", "type_en": "City & Lake" },
     { "name": "Turku", "region": "Finland", "type_ar": "أقدم مدينة فنلندية", "type_en": "Oldest Finnish city" },
     { "name": "Häme", "region": "Finland", "type_ar": "إقليم تاريخي", "type_en": "Historical province" },
+    { "name": "Luoto", "region": "Finland", "type_ar": "لاحقة جزيرة صخرية", "type_en": "Rocky islet suffix" },
     { "name": "Stockholm", "region": "Sweden", "type_ar": "عاصمة السويد", "type_en": "Capital of Sweden" },
     { "name": "Göteborg", "region": "Sweden", "type_ar": "مدينة ساحلية", "type_en": "Coastal city" },
     { "name": "Kiruna", "region": "Sweden", "type_ar": "مدينة شمالية", "type_en": "Northern city" },
     { "name": "Visby", "region": "Sweden", "type_ar": "مدينة تاريخية (لاحقة by)", "type_en": "Historical town (-by suffix)" },
     { "name": "Kyrkoby", "region": "Finland / Sweden", "type_ar": "قرية الكنيسة (لاحقة by)", "type_en": "Church village (-by suffix)" },
+    { "name": "Uppsala", "region": "Sweden", "type_ar": "القاعات المرتفعة التاريخية", "type_en": "Historic high halls" },
+    { "name": "Östersund", "region": "Sweden", "type_ar": "المضيق الشرقي", "type_en": "Eastern strait" },
+    { "name": "Karlstad", "region": "Sweden", "type_ar": "مدينة الاستقرار الملكية", "type_en": "Royal settlement city" },
+    { "name": "Malmö", "region": "Sweden", "type_ar": "الجزيرة الرملية / الملتقى", "type_en": "Sand island / Gathering place" },
+    { "name": "Torp", "region": "Sweden / Norway", "type_ar": "لاحقة قرية ومزرعة", "type_en": "Village / Croft suffix" },
     { "name": "Berg", "region": "Sweden / Norway", "type_ar": "جبل", "type_en": "Mountain" },
     { "name": "Borg", "region": "Sweden / Iceland", "type_ar": "حصن / قلعة", "type_en": "Fortress" },
-    { "name": "Fjord", "region": "Norway", "type_ar": "مضيق بحري جليدي", "type_en": "Glacial fjord" },
+     { "name": "Fjord", "region": "Norway", "type_ar": "مضيق بحري جليدي", "type_en": "Glacial fjord" },
     { "name": "Foss", "region": "Norway / Iceland", "type_ar": "شلال", "type_en": "Waterfall" },
     { "name": "Trondheim", "region": "Norway", "type_ar": "مدينة تاريخية", "type_en": "Historical city" },
     { "name": "Bergen", "region": "Norway", "type_ar": "مدينة الجبال", "type_en": "City of mountains" },
-    { "name": "Reykjavík", "region": "Iceland", "type_ar": "عاصمة أيسلندا", "type_en": "Capital of Iceland" },
+    { "name": "Ålesund", "region": "Norway", "type_ar": "مدينة المضيق الساحلية", "type_en": "Coastal strait city" },
+    { "name": "Stavanger", "region": "Norway", "type_ar": "مرفأ الخليج الصخري", "type_en": "Rocky bay harbor" },
+    { "name": "Strand", "region": "Norway / Sweden", "type_ar": "لاحقة شاطئ وساحل", "type_en": "Beach / Coast suffix" },
+    { "name": "Telemark", "region": "Norway", "type_ar": "إقليم المرتفعات والمراعي", "type_en": "Highland & borderland region" },
+    { "name": "Tromsø", "region": "Norway", "type_ar": "جزيرة القطب الشمالي", "type_en": "Arctic island city" },
+    { "name": "Reykjavik", "region": "Iceland", "type_ar": "عاصمة أيسلندا", "type_en": "Capital of Iceland" },
     { "name": "Jökull", "region": "Iceland", "type_ar": "نهر جليدي", "type_en": "Glacier" },
     { "name": "Vatnajökull", "region": "Iceland", "type_ar": "أكبر نهر جليدي", "type_en": "Largest glacier" },
     { "name": "Geysir", "region": "Iceland", "type_ar": "نبع ماء فوار", "type_en": "Hot spring geyser" },
+    { "name": "Hraun", "region": "Iceland", "type_ar": "حقل حمم بركانية", "type_en": "Lava field" },
+    { "name": "Eyja", "region": "Iceland", "type_ar": "جزيرة أيسلندية", "type_en": "Icelandic island" },
+    { "name": "Þingvellir", "region": "Iceland", "type_ar": "سهول البرلمان التاريخية", "type_en": "Historic assembly plains" },
+    { "name": "Snæfell", "region": "Iceland", "type_ar": "جبل الثلج", "type_en": "Snow mountain" },
+    { "name": "Holt", "region": "Iceland / Norway", "type_ar": "لاحقة تل مشجر", "type_en": "Wooded hill suffix" },
     { "name": "Sápmi", "region": "Sámi Land", "type_ar": "موطن شعب السامي", "type_en": "Sámi homeland" },
     { "name": "Duottar", "region": "Sámi Land", "type_ar": "جبل التندرا", "type_en": "Tundra mountain" },
-    { "name": "Njárga", "region": "Sámi Land", "type_ar": "رأس أرضي", "type_en": "Cape / Promontory" }
-  ] ,"geo_proofs": {
-    "järvi": {
-      "proof_ar": "البرهنة الجغرافية: بحيرات فنلندا الجليدية تتميز بحواف صخرية وترابية منحدرة تحيط بحوض الماء، وهو ما يطابق تماماً دلالة الجذر العربي (جُرْف) أي حافة الماء المنحدرة والمأكولة بالسيل.",
-      "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a steep water-eroded bank."
+    { "name": "Njárga", "region": "Sámi Land", "type_ar": "رأس أرضي", "type_en": "Cape / Promontory" },
+    { "name": "Karasjok", "region": "Sámi Land", "type_ar": "عاصمة ثقافة السامي", "type_en": "Sámi cultural capital" },
+    { "name": "Čohkka", "region": "Sámi Land", "type_ar": "قمة جبلية حادة", "type_en": "Sharp mountain peak" }
+  ],
+  "geo_proofs": {
+    "jarvi": {
+      "proof_ar": "البرهنة الجغرافية: تتميز البحيرات الجليدية الفنلندية بحواف صخرية وزوايا منحدرة تحيط بحوض الماء، وهو ما يطابق تماماً دلالة الجذر العربي (جرف) أي حافة الماء المنحدرة والمأكولة بالسيل.",
+      "proof_en": "Geographical Proof: Finnish glacial lakes feature eroded, steep rocky and earthy banks framing the water basin, matching the Arabic root (Jurf) denoting a water-eroded bank."
     },
     "saari": {
       "proof_ar": "البرهنة الجغرافية: يتكون الأرخبيل الفنلندي من عشرات الآلاف من الكتل اليابسة المعزولة وسط الماء، وهو عين مفهوم (الجزيرة) في الجغرافيا العربية التي سميت بذلك لانقطاعها وانعزالها عن البر.",
-      "proof_en": "Geographical Proof: The Finnish archipelago consists of thousands of landmasses isolated by water, matching the Arabic (Jazira) named for being cut off from the mainland."
+      "proof_en": "Geographical Proof: The Finnish archipelago consists of thousands of landmasses isolated by water, matching the Arabic concept of (Jazira / Shara) for isolated land surrounded by water."
     },
     "fjord": {
-      "proof_ar": "البرهنة الجغرافية: الفييورد النرويجي هو شق صخري عميق وضيق نحتته الأنهار الجليدية وتغمره مياه البحر، وهو الوصف الدقيق للجذر العربي (فُرْجَة) أي الشق المتسع بين جبلين.",
-      "proof_en": "Geographical Proof: A Norwegian fjord is a deep, narrow cleft carved by glaciers and flooded by the sea, matching the Arabic (Furja) meaning a cleft or gap between two mountains."
+      "proof_ar": "البرهنة الجغرافية: الفيورد النرويجي هو شق صخري عميق وضيق نحتته الأنهار الجليدية وغمره ماء البحر، وهو الوصف الدقيق للجذر العربي (فرجة) أي الشق الفسيح بين جبلين.",
+      "proof_en": "Geographical Proof: A Norwegian fjord is a deep, narrow cleft carved by glaciers and flooded by the sea, accurately matching the Arabic root (Furja) denoting a deep cleft between mountains."
     },
     "by": {
-      "proof_ar": "البرهنة الجغرافية: نشأت المستوطنات والقرى الإسكندنافية الأولى (اللاحقة -by) حول مصادر المياه الجوفية العذبة، وهو ما يطابق الجذر العربي (بِئْر / بِير) حيث تُسمى المدن والقرى باسم البئر الذي قامت عليه (مثل بئر السبع).",
-      "proof_en": "Geographical Proof: Early Scandinavian villages (-by) clustered around freshwater sources, mirroring the Arabic (Bir/Well) where settlements are named after their vital water well."
+      "proof_ar": "البرهنة الجغرافية: ارتبطت نشأة المستوطنات والقرى الإسكندنافية الأولى حيث السكن المدني والقرى باسم البئر الذي قامت عليه (مثل بير السبع)، لالتفاف المساكن حول مصادر المياه العذبة.",
+      "proof_en": "Geographical Proof: Early Scandinavian villages (-by) clustered around freshwater sources, mirroring traditional Semitic settlements named after the central water well (Bi'r / Bir)."
     },
     "camp": {
-      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان المحصن أو التجمع السكني المؤقت الذي يتحول لقرية، وهو عين دلالة الجذر العربي (كَفْر) الذي يُطلق تاريخياً على القرية أو الموضع المحصن.",
-      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified encampment evolving into a village, matching the Arabic (Kafr) historically used for a village or fortified settlement."
+      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على المعسكر أو الحي المحصن، وهو عين دلالة الجذر العربي (كفر) الذي يطلق تاريخياً على القرية أو الموضع المحصن.",
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified encampment evolving into a village, matching the Arabic root (Kafr) for a fortified settlement."
     },
     "kamp": {
-      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان المحصن أو التجمع السكني، وهو عين دلالة الجذر العربي (كَفْر) الذي يُطلق تاريخياً على القرية أو الموضع المحصن.",
-      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified settlement, matching the Arabic (Kafr) historically used for a village."
+      "proof_ar": "البرهنة الجغرافية: تدل اللاحقة (Camp / Kamp / Kamppi) على الميدان أو المعسكر، وهو عين دلالة الجذر العربي (كفر) الذي يطلق تاريخياً على القرية أو الموضع المحصن.",
+      "proof_en": "Geographical Proof: (Camp/Kamp) denotes an enclosed field or fortified settlement, matching the Arabic root (Kafr)."
     },
     "vaara": {
-      "proof_ar": "البرهنة الجغرافية: يُطلق مصطلح (Vaara) في شرق وشمال فنلندا على التلال المرتفعة المغطاة بالغابات الكثيفة وصعبة الاجتياز، وهو ما يطابق الجذر العربي (وَعْر) أي المكان المرتفع صعب المسالك.",
-      "proof_en": "Geographical Proof: (Vaara) refers to forested, rugged hills in northern/eastern Finland, matching the Arabic (Wa'r) denoting rugged, difficult-to-traverse terrain."
+      "proof_ar": "البرهنة الجغرافية: يطلق مصطلح (Vaara) على التلال والجبال المغطاة بالغابات الكثيفة في شرق وشمال فنلندا، وهو ما يطابق الجذر العربي (ورى) أي المكان المرتفع المستتر بسمك الغطاء النباتي.",
+      "proof_en": "Geographical Proof: (Vaara) refers to forested, rugged hills in northern/eastern Finland, matching the Arabic root (Wara) for elevated terrain concealed by dense vegetation."
     },
     "tunturi": {
-      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Tunturi) الجبال القطبية الشاهقة والجرداء في إقليم لابلاند، وهو ما يوافق الجذر العربي (طَوْد) الذي يصف الجبل العظيم المرتفع في السماء.",
-      "proof_en": "Geographical Proof: (Tunturi) describes towering, treeless arctic mountains in Lapland, corresponding to the Arabic (Tawd) denoting a massive, towering mountain."
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Tunturi) الجبال القطبية العالية الجرداء في إقليم لابلاند، وهو ما يوافق الجذر العربي (طور) الذي يصف الجبل العظيم المرتفع في السماء.",
+      "proof_en": "Geographical Proof: (Tunturi) describes towering, treeless arctic mountains in Lapland, corresponding to the Arabic root (Tur) for a prominent lofty mountain."
     },
     "niemi": {
-      "proof_ar": "البرهنة الجغرافية: يُطلق مصطلح (Niemi) على اللسان اليابس الممتد داخل البحيرة أو البحر كأنه ينمو ويتقدم في الماء، وهو ما يطابق الجذر العربي (نَمَا) الدال على الامتداد والنتوء.",
-      "proof_en": "Geographical Proof: (Niemi) describes a headland protruding into a lake or sea as if growing outward, matching the Arabic root (Nama) signifying extension and protrusion."
+      "proof_ar": "البرهنة الجغرافية: يطلق مصطلح (Niemi) على الرأس الأرضي أو شبه الجزيرة التي تمتد داخل البحيرة أو البحر كأنه ينمو ويتقدم في الماء، وهو ما يطابق الجذر العربي (نمو) الدال على الامتداد والنتوء.",
+      "proof_en": "Geographical Proof: (Niemi) describes a headland protruding into a lake or sea as if growing outward, matching the Arabic root (Numuw) for outward protrusion."
     },
     "kallio": {
-      "proof_ar": "البرهنة الجغرافية: تشير كلمة (Kallio) إلى الهضاب الجرانيتية الصخرية المرتفعة التي تُبنى فوقها التحصينات، وهو ما يطابق الجذر العربي (قَلْعَة) أي الحصن الممتنع في قمة جبل أو صخرة.",
-      "proof_en": "Geographical Proof: (Kallio) refers to elevated granite bedrock hills ideal for defense, matching the Arabic (Qal'a) meaning a fortress perched on a high crag."
+      "proof_ar": "البرهنة الجغرافية: تشير كلمة (Kallio) إلى الهضاب الصخرية الجرانيتية المرتفعة التي تُبنى فوقها التحصينات، وهو ما يطابق الجذر العربي (قلعة) أي الحصن الممتنع في قمة جبل أو صخرة.",
+      "proof_en": "Geographical Proof: (Kallio) refers to elevated granite bedrock hills ideal for defense, matching the Arabic root (Qal'a) for a rock-built citadel."
     },
     "korpi": {
-      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Korpi) الغابات المظلمة الكثيفة والمستنقعات غير المأهولة، وهو ما يطابق دلالة الجذر العربي (قَفْر) أي الأرض البرية الخالية الموحشة.",
-      "proof_en": "Geographical Proof: (Korpi) denotes dense, uninhabited wilderness forests, matching the Arabic (Qafr) meaning desolate, uninhabited wild terrain."
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Korpi) الغابات البرية الكثيفة والمستنقعات غير المأهولة، وهو ما يطابق دلالة الجذر العربي (قفر) أي الأرض البرية الخالية الموحشة.",
+      "proof_en": "Geographical Proof: (Korpi) denotes dense, uninhabited wilderness forests, matching the Arabic root (Qafr) for untamed wilderness."
+    },
+    "hraun": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Hraun) في أيسلندا إلى الحقول الصخرية السوداء المتصلبة من الحمم البركانية، وهو ما يطابق دلالة الجذر العربي (حرق) أو (حرة) أي الأرض البركانية ذات الحجارة السوداء المحترقة، مع اختزال صوت الحاء إلى (H).",
+      "proof_en": "Geographical Proof: (Hraun) in Iceland denotes solidified black volcanic lava fields, matching the Arabic root (Harq / Harrah) for scorched black basaltic terrain, with the pharyngeal /ħ/ shifting to /h/."
+    },
+    "čohkka": {
+      "proof_ar": "البرهنة الجغرافية: تصف كلمة (Čohkka) في لغة السامي القمم الجبلية المدببة والحادة، وهو ما يطابق الجذر العربي (شوك) الدال على الحدّة والنتوء، مع تضعيف الكاف (kk) لمطابقة تشديد البنية العربية.",
+      "proof_en": "Geographical Proof: (Čohkka) in Sámi describes sharp, pointed mountain peaks, corresponding to the Arabic root (Shawk) denoting sharpness and protrusion, with consonant gemination (kk)."
+    },
+    "jokull": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الأيسلندية (Jökull) إلى الكتل الجليدية الضخمة والأنهار المتجمدة الدائمة، وهو ما يطابق دلالة الجذر العربي (جمد / جلل) لما يغطي الأرض بغطاء صلب كثيف، مع إمالة الصوائت الوسطى (Ö, U) وتضعيف اللام (ll).",
+      "proof_en": "Geographical Proof: The Icelandic suffix (Jökull) denotes massive glaciers and permanent ice caps, corresponding to the Arabic root (Jalal / Jamad) for a dense solid covering, exhibiting vowel fronting (Ö, U) and lateral gemination (ll)."
+    },
+    "geysir": {
+      "proof_ar": "البرهنة الجغرافية: يصف المصطلح الأيسلندي (Geysir) الينابيع الحارة التي تقذف الماء المغلي والبخار بقوة نحو الأعلى، وهو ما يطابق الجذر العربي (جيش / جأش) الدال على فوران الماء وغليانه واندفاعه من باطن الأرض.",
+      "proof_en": "Geographical Proof: The Icelandic term (Geysir) describes hot springs erupting boiling water and steam, matching the Arabic root (Jasha) denoting gushing and boiling water."
+    },
+    "duottar": {
+      "proof_ar": "البرهنة الجغرافية: تشير كلمة (Duottar) في لغة السامي إلى الهضاب الجرداء المرتفعة والممتدة في التندرا القطبية، وهو ما يطابق الجذر العربي (ظهر / طور) الدال على المرتفع البارز من الأرض، مع نزع التفخيم عن الطاء/الظاء إلى (D/T) وتضعيف التاء (tt).",
+      "proof_en": "Geographical Proof: (Duottar) in Sámi denotes elevated, treeless arctic tundra plateaus, matching the Arabic root (Dahr / Tur) for an elevated land mass, undergoing de-emphaticization (D/T) and stop gemination (tt)."
+    },
+    "njárga": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة السامية (Njárga) اللسان الأرضي الضيق أو الرأس الممتد داخل البحر أو البحيرة، وهو ما يطابق دلالة الجذر العربي (نجد / نغر) لما ارتفع وبرز وتقدم في الماء، مع إمالة الألف الوسطى (Á).",
+      "proof_en": "Geographical Proof: The Sámi suffix (Njárga) describes a narrow peninsula or promontory jutting into water, matching the Arabic root (Najd) for protruding high land, with vowel fronting (Á)."
+    },
+    "sund": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة الإسكندنافية (Sund) كما في مدينتي Ålesund وÖstersund إلى المضيق المائي الضيق الذي يصل بين مسطحين مائيين أو يقرب بين ضفتين، وهو ما يطابق الجذر العربي (سند) الدال على الاتصال والتقارب المكاني.",
+      "proof_en": "Geographical Proof: The Scandinavian suffix (Sund), as in Ålesund and Östersund, denotes a narrow strait connecting bodies of water or bringing shores close together, matching the Arabic root (Sanad) for junction and proximity."
+    },
+    "skog": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Skog) الغابات الكثيفة والأحراش الشجرية في السويد والنرويج، وهو ما يطابق دلالة الجذر العربي (سقو / شجر) للأرض المرتوية كثيرة الأشجار، مع اختزال القاف إلى (K/G).",
+      "proof_en": "Geographical Proof: The suffix (Skog) describes dense forests and woodlands in Sweden and Norway, matching the Arabic root (Saqw / Shajar) for well-watered wooded land, with velar/uvular shift to (K/G)."
+    },
+    "elv": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Elv) في النرويج والسويد إلى الأنهار والمجاري المائية المتدفقة، وتظهر فيها ظاهرة التبادل الشفوي (V ↔ ب/و) مع اختزال الصوت الحلقي (ع) في الجذر العربي (عبر / يعبوب) الدال على النهر الجاري.",
+      "proof_en": "Geographical Proof: The suffix (Elv) in Norway and Sweden denotes flowing rivers, exhibiting labial shift (V ↔ B/W) and pharyngeal reduction (ع) from the Arabic root (Abr / Ya'bub) for a flowing river."
+    },
+    "vann": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة النرويجية (Vann) البحيرات والتجمعات المائية العذبة، وهو ما يطابق الجذر العربي (بطن / ينبوع) للمنخفض المائي، وفق قانون التبادل الشفوي المغلق (V ↔ ب) وتضعيف النون (nn).",
+      "proof_en": "Geographical Proof: The Norwegian suffix (Vann) denotes freshwater lakes, matching the Arabic root (Batn / Yanbu') for a water basin, following closed labial interchange (V ↔ B) and nasal gemination (nn)."
+    },
+    "strand": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Strand) في النرويج والسويد وأيسلندا إلى الشاطئ والخط الساحلي الممتد على حافة الماء، وهو ما يطابق دلالة الجذر العربي (شطر) أي الجانب والحدّ الفاصل، مع نزع التفخيم عن الطاء إلى (T) والقلب المكاني للأصوات السائلة.",
+      "proof_en": "Geographical Proof: The suffix (Strand) in Norway, Sweden, and Iceland denotes a beach or extended coastline, matching the Arabic root (Shatr) for edge and boundary, with de-emphaticization (T) and liquid metathesis."
+    },
+    "mark": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Mark) كما في أقاليم Telemark وFinnmark الأراضي الحدودية الواسعة والمراعي المشجرة، وهو ما يطابق تماماً الجذر العربي (مرج) الدال على الأرض الفسيحة ذات النبات والمرعى، مع تحول الجيم/القاف إلى (K).",
+      "proof_en": "Geographical Proof: The suffix (Mark), as in Telemark and Finnmark, describes vast borderlands and wooded pastures, directly matching the Arabic root (Marj) for an expansive meadow/pasture, with velar shift to (K)."
+    },
+    "fell": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Fell / Fjall) في أيسلندا والدول الإسكندنافية إلى الجبال والقمم الصخرية المرتفعة مثل جبل Snæfell، وتطابق الجذر العربي (فلق / قلة) الدال على قمة الجبل، وفق قانون التبادل الشفوي (F) وتضعيف اللام (ll).",
+      "proof_en": "Geographical Proof: The suffix (Fell / Fjall) in Iceland and Scandinavia denotes mountains and rocky peaks such as Snæfell, matching the Arabic root (Falaq / Qulla) for mountain summit, exhibiting labial interchange (F) and gemination (ll)."
+    },
+    "luoto": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة الفنلندية (Luoto) الجزر الصخرية الصغيرة المنخفضة والبارزة فوق سطح البحر، وهو ما يطابق الجذر العربي (لطأ) الدال على الصخرة اللاصقة بالأرض أو قليلة الارتفاع، مع نزع الإطباق عن الطاء إلى (T).",
+      "proof_en": "Geographical Proof: The Finnish suffix (Luoto) describes small, low-lying rocky islets (skerries) protruding from the sea, matching the Arabic root (Lata) for a low ground-hugging rock, undergoing de-emphaticization (T)."
+    },
+    "stad": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Stad) في السويد والنرويج كما في Karlstad وFredrikstad إلى المكان المستقر والمأهول، وهو ما يطابق الجذر العربي (سطح / سدد) للموضع الممهد المستقر، مع ترقيق الطاء إلى (T).",
+      "proof_en": "Geographical Proof: The suffix (Stad) in Sweden and Norway, as in Karlstad and Fredrikstad, denotes a settled place or city, matching the Arabic root (Sath / Sadad) for leveled, stable ground, undergoing de-emphaticization (T)."
+    },
+    "torp": {
+      "proof_ar": "البرهنة الجغرافية: تصف اللاحقة (Torp / Þorp) القرى الصغيرة والمزارع الريفية المعزولة، وتطابق الجذر العربي (ترب / درب) الدال على الأرض الزراعية والمسلك الريفي، مع التبادل الشفوي للباء إلى (P).",
+      "proof_en": "Geographical Proof: The suffix (Torp / Þorp) describes small villages and rural farmsteads, matching the Arabic root (Tarb / Darb) for soil and rural path, exhibiting labial shift (B ↔ P)."
+    },
+    "holt": {
+      "proof_ar": "البرهنة الجغرافية: تشير اللاحقة (Holt) في أيسلندا والنرويج إلى التلال الصخرية والأحراش المرتفعة، وهو ما يطابق الجذر العربي (خلد) الدال على الصخر الصلب والمكان المرتفع، مع اختزال الخاء الحلقية إلى (H) وترقيق الدال إلى (T).",
+      "proof_en": "Geographical Proof: The suffix (Holt) in Iceland and Norway denotes rocky hills and elevated woods, matching the Arabic root (Khald) for solid rock and high ground, with pharyngeal reduction (H) and stop shift (T)."
+    },
+    "malmö": {
+      "proof_ar": "البرهنة الجغرافية: يتكون اسم مدينة (Malmö) السويدية من مقطع (Malm) بمعنى الرمل أو الحصى المتجمع، واللاحقة (Ö) بمعنى الجزيرة، ويطابق الجذر العربي (ملأ / رمل) الدال على الكثرة والتجمع الرملي الساحلي.",
+      "proof_en": "Geographical Proof: The Swedish city name (Malmö) combines (Malm) meaning sand/gravel pile and the island suffix (Ö), matching the Arabic root (Mala / Raml) for coastal sand accumulation and fullness."
+    },
+    "tromsø": {
+      "proof_ar": "البرهنة الجغرافية: تقع مدينة (Tromsø) النرويجية على جزيرة قطبية (حيث تشير Ø إلى الجزيرة)، ويرتبط جذرها بالتيارات المائية المحيطة والتضاريس البارزة في أقصى الشمال.",
+      "proof_en": "Geographical Proof: The Norwegian city (Tromsø) sits on an Arctic island (denoted by the suffix Ø), reflecting surrounding sea currents and prominent northern coastal terrain."
     }
   }
 }
